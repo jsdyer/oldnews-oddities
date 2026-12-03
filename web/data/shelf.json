@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "capturedAt": "2026-12-03T02:40:55Z",
+  "collectionCheckedAt": "2026-12-03T03:02:09Z",
   "configSha256": "f7c6c21b234ecc304f93e16c22ecfa98ced47f13852ebdd589e2e18589231ad5",
   "topicsSha256": "905343e8b4f7db4c55846b3cfae2f3d69426a893c76be5f2c0b9c1544a4701eb",
   "publisher": "Library of Congress / Chronicling America",
@@ -1045,5 +1046,10 @@
       "sourceTransport": "CoolCode newspaper gateway",
       "sourceCheckedAt": "2026-12-03T02:48:40.592000+00:00"
     }
-  ]
+  ],
+  "collectionRun": {
+    "repository": "jsdyer/oldnews-oddities",
+    "id": "47024416486",
+    "attempt": "1"
+  }
 }
