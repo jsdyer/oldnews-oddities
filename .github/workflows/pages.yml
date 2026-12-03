@@ -34,17 +34,23 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
-      - name: Refresh configured newspaper shelves
+      - name: Decide whether the newspaper shelves need collection
+        id: plan
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         env:
-          LOC_USER_AGENT: ${{ secrets.LOC_USER_AGENT }}
           FORCE_REFRESH: ${{ github.event_name == 'schedule' || inputs.refresh_data }}
         run: |
           if [ "$FORCE_REFRESH" = "true" ]; then
-            python3 scripts/collect.py
+            echo 'collect=true' >> "$GITHUB_OUTPUT"
           else
-            python3 scripts/collect.py --if-config-changed
+            decision=$(python3 scripts/collect.py --needs-refresh)
+            echo "collect=$decision" >> "$GITHUB_OUTPUT"
           fi
+      - name: Collect and verify newspaper shelf sources
+        if: steps.plan.outputs.collect == 'true'
+        env:
+          LOC_USER_AGENT: ${{ secrets.LOC_USER_AGENT }}
+        run: python3 scripts/collect.py
       - name: Test the application
         run: node --test tests/*.test.mjs
       - name: Test the builder
@@ -70,7 +76,7 @@ jobs:
       - name: Check application in a browser
         run: python3 tests/browser_smoke.py
       - name: Commit validated discovery shelf
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: steps.plan.outputs.collect == 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

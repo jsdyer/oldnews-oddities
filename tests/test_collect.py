@@ -66,3 +66,36 @@ class CollectorTests(unittest.TestCase):
         with patch('collect.urlopen', return_value=BytesIO(json.dumps(payload).encode())):
             with self.assertRaisesRegex(ValueError, 'acquisition time'):
                 read_topic(source_url(self.config['topics'][0], 12), 10)
+
+    def test_noop_preserves_the_receipt_and_changed_watchlist_requires_collection(self):
+        import tempfile
+        from datetime import datetime, timedelta, timezone
+        from unittest.mock import patch
+        from collect import collect, needs_refresh
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root/'web/data').mkdir(parents=True)
+            (root/'scripts').mkdir()
+            config = dict(self.config, topics=self.config['topics'][:1])
+            (root/'web/config.json').write_text(json.dumps(config))
+            captured = datetime.now(timezone.utc) - timedelta(minutes=10)
+            acquired = ({'results': [], 'pagination': {'of': 0}}, captured, '1'*64, 'CoolCode newspaper gateway')
+            env = {'GITHUB_ACTIONS': 'true', 'GITHUB_REPOSITORY': 'owner/tool',
+                   'GITHUB_RUN_ID': '320', 'GITHUB_RUN_ATTEMPT': '2'}
+            self.assertTrue(needs_refresh(root))
+            with patch.dict('os.environ', env), patch('collect.read_topic', return_value=acquired) as request:
+                collect(root)
+                request.assert_called_once()
+            path = root/'web/data/shelf.json'
+            before = path.read_bytes()
+            saved = json.loads(before)
+            self.assertEqual(saved['collectionRun'], {'repository':'owner/tool','id':'320','attempt':'2'})
+            self.assertGreater(datetime.fromisoformat(saved['collectionCheckedAt']), captured)
+            self.assertEqual(datetime.fromisoformat(saved['capturedAt']), captured.replace(microsecond=0))
+            self.assertFalse(needs_refresh(root))
+            with patch('collect.read_topic') as request:
+                collect(root, if_changed=True)
+                request.assert_not_called()
+            self.assertEqual(before, path.read_bytes())
+            (root/'scripts/retained-watchlist.json').write_text(json.dumps(self.config['topics'][1:]))
+            self.assertTrue(needs_refresh(root))

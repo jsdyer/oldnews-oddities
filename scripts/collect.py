@@ -4,6 +4,7 @@ import argparse
 from datetime import datetime, timedelta, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import time
@@ -51,7 +52,7 @@ def read_topic(url, timeout):
         envelope = json.loads(raw)
         captured = datetime.fromisoformat(envelope['fetched_at'].replace('Z', '+00:00'))
         now = datetime.now(timezone.utc)
-        if captured.tzinfo is None or not now - timedelta(hours=2) <= captured <= now + timedelta(minutes=1):
+        if captured.tzinfo is None or not now - timedelta(hours=1) <= captured <= now + timedelta(minutes=1):
             raise ValueError('Newspaper gateway response has an invalid acquisition time')
         return envelope['data'], captured, hashlib.sha256(raw).hexdigest(), 'CoolCode newspaper gateway'
     except HTTPError as error:
@@ -89,19 +90,33 @@ def normalize_response(data):
     if not isinstance(total,int) or total<0: raise ValueError('Invalid total')
     return records,total
 
-def collect(root=ROOT, if_changed=False):
+def configured_topics(root):
     config_bytes=(root/'web/config.json').read_bytes()
     config=validate_config(json.loads(config_bytes)); digest=hashlib.sha256(config_bytes).hexdigest()
-    dest=root/'web/data/shelf.json'
-    topics=[]
     watchlist=root/'scripts/retained-watchlist.json'
     extra=json.loads(watchlist.read_text()) if watchlist.exists() else []
     all_topics=validate_config({**config,'topics':[*config['topics'],*extra]})['topics']
     selection = hashlib.sha256(json.dumps(all_topics, sort_keys=True).encode()).hexdigest()
-    if if_changed and dest.exists():
-        saved=json.loads(dest.read_text())
-        if saved.get('configSha256')==digest and saved.get('topicsSha256')==selection:
-            print('Configuration unchanged; retaining current shelf.');return
+    return config, all_topics, digest, selection
+
+
+def needs_refresh(root=ROOT):
+    _, _, digest, selection = configured_topics(root)
+    dest = root/'web/data/shelf.json'
+    if not dest.exists():
+        return True
+    saved = json.loads(dest.read_text())
+    return (saved.get('configSha256') != digest or saved.get('topicsSha256') != selection
+            or not saved.get('collectionCheckedAt'))
+
+
+def collect(root=ROOT, if_changed=False):
+    if if_changed and not needs_refresh(root):
+        print('Configuration unchanged; retaining current shelf.')
+        return
+    config, all_topics, digest, selection = configured_topics(root)
+    dest = root/'web/data/shelf.json'
+    topics=[]
     times=[]
     for i,t in enumerate(all_topics):
         if i: time.sleep(max(4,config.get('minimumRequestIntervalSeconds',4)))
@@ -111,11 +126,21 @@ def collect(root=ROOT, if_changed=False):
         times.append(captured)
         topics.append({'id':t['id'],'label':t['label'],'description':t['description'],'query':t['query'],'operator':t['operator'],'fromYear':t['fromYear'],'toYear':t['toYear'],'total':total,'records':records,'sourceUrl':url,'sourceSha256':digest_source,'sourceTransport':transport,'sourceCheckedAt':captured.isoformat()})
         print(f'  {len(records)} pages; {total} search matches',flush=True)
-    result={'schemaVersion':1,'capturedAt':min(times).astimezone(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z'),'configSha256':digest,'topicsSha256':selection,'publisher':'Library of Congress / Chronicling America','topics':topics}
+    completed = datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z')
+    result={'schemaVersion':1,'capturedAt':min(times).astimezone(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z'),'collectionCheckedAt':completed,'configSha256':digest,'topicsSha256':selection,'publisher':'Library of Congress / Chronicling America','topics':topics}
+    if os.environ.get('GITHUB_ACTIONS') == 'true':
+        result['collectionRun'] = {'repository': os.environ['GITHUB_REPOSITORY'], 'id': os.environ['GITHUB_RUN_ID'], 'attempt': os.environ['GITHUB_RUN_ATTEMPT']}
     dest.parent.mkdir(exist_ok=True)
     temp=dest.with_suffix('.tmp');temp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');temp.replace(dest)
     print('Saved validated shelf.')
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--if-config-changed',action='store_true');args=parser.parse_args()
-    collect(if_changed=args.if_config_changed)
+    parser=argparse.ArgumentParser()
+    group=parser.add_mutually_exclusive_group()
+    group.add_argument('--if-config-changed',action='store_true')
+    group.add_argument('--needs-refresh',action='store_true',help='Print true or false without requesting newspaper data.')
+    args=parser.parse_args()
+    if args.needs_refresh:
+        print('true' if needs_refresh() else 'false')
+    else:
+        collect(if_changed=args.if_config_changed)
