@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {searchSpec,searchUrl,normalizeResponse,safeUrl,textUrl,matchedExcerpt,filterRecords,csv,receipt} from '../web/model.mjs';
 const shelf=JSON.parse(fs.readFileSync(new URL('../web/data/shelf.json',import.meta.url)));
 const config=JSON.parse(fs.readFileSync(new URL('../web/config.json',import.meta.url)));
+const watchlist=JSON.parse(fs.readFileSync(new URL('../scripts/retained-watchlist.json',import.meta.url)));
 test('arbitrary search terms and dates reach page-specific provider query',()=>{const s=searchSpec('mechanical man','PHRASE',1850,1920);const u=new URL(searchUrl(s,20,2));assert.equal(u.searchParams.get('qs'),'mechanical man');assert.equal(u.searchParams.get('dl'),'page');assert.equal(u.searchParams.get('start_date'),'1850-01-01');assert.equal(u.searchParams.get('sp'),'2');assert.equal(new URL(searchUrl(s,20,2,false)).searchParams.has('fo'),false);});
 test('invalid requests rejected before fetching',()=>{for(const args of [['','AND',1900,1920],['a','BAD',1900,1920],['a','AND',1920,1900],['a','OR',100,1920]])assert.throws(()=>searchSpec(...args));});
 test('provider match count uses of, not page total',()=>{const r=normalizeResponse({results:[{page_id:'one',url:'http://www.loc.gov/resource/test/?sp=2',date:'1900-01-01',title:'<script>not HTML</script>',image_url:['https://evil.test/x.jpg'],number_page:['2']},{page_id:'one',url:'https://www.loc.gov/resource/test/?sp=2',date:'1900-01-01'}],pagination:{of:59,total:10}});assert.equal(r.total,59);assert.equal(r.records.length,1);assert.equal(r.records[0].image,null);assert.equal(r.records[0].title,'<script>not HTML</script>');});
@@ -11,7 +12,20 @@ test('untrusted links are not published',()=>{assert.equal(safeUrl('javascript:a
 test('legitimate empty search distinct from malformed API response',()=>{assert.deepEqual(normalizeResponse({results:[],pagination:{of:0,total:0}}),{records:[],total:0});assert.throws(()=>normalizeResponse({error:'rate limited'}));assert.throws(()=>normalizeResponse({results:[{url:'https://evil.test/'}],pagination:{of:1}}));});
 test('OCR excerpts are offered only when a query term appears',()=>{assert.equal(matchedExcerpt({ocrExcerpt:'ordinary weather report'},'sea serpent'),'');assert.match(matchedExcerpt({ocrExcerpt:'A report about a sea serpent was contested.'},'sea serpent'),/serpent/);});
 test('saved receipt stays source-linked and CSV neutralizes formulas',()=>{const r={id:'a',title:'=SUM(A1)',date:'1900-01-01',city:'A',state:'B',url:'https://www.loc.gov/resource/a'};assert.match(csv([r]),/"'=SUM/);assert.equal(receipt([r],{query:'test'},'now').records[0].url,r.url);assert.equal(new URL(textUrl(r.url)).searchParams.get('st'),'text');});
-test('shelf expands with every configured topic and data-driven records',()=>{assert.deepEqual(shelf.topics.map(t=>t.id),config.topics.map(t=>t.id));for(const topic of shelf.topics){assert.ok(topic.records.length>0);assert.ok(topic.total>=topic.records.length);assert.equal(filterRecords(topic.records,'').length,topic.records.length);for(const r of topic.records)assert.ok(safeUrl(r.url));}});
+test('shelf covers the configured topics and the reviewed watchlist',()=>{
+  const primary = config.topics.map(topic => topic.id);
+  const extra = watchlist.map(topic => topic.id);
+  const ids = shelf.topics.map(topic => topic.id);
+  assert.deepEqual(ids.slice(0, primary.length), primary);
+  if (shelf.topicsSha256) assert.deepEqual(ids.slice(primary.length), extra);
+  else assert.ok(ids.slice(primary.length).every(id => extra.includes(id)));
+  for(const topic of shelf.topics){
+    assert.ok(topic.records.length>0);
+    assert.ok(topic.total>=topic.records.length);
+    assert.equal(filterRecords(topic.records,'').length,topic.records.length);
+    for(const record of topic.records) assert.ok(safeUrl(record.url));
+  }
+});
 
 import {sourceSearch,importLibraryResults,readLibraryResponse,searchError} from '../web/model.mjs';
 const importSpec=searchSpec('Halifax','AND',1917,1917);

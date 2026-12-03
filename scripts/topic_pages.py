@@ -68,5 +68,5 @@ def saved_examples(stage):
         topic = topics.get(key)
         if not topic or not topic.get('records') or topic.get('query') != EXPECTED_PHRASES[key]:
             continue
-        yield ('topics', slug, key, title, intro, topic['records'], bundle['capturedAt'],
+        yield ('topics', slug, key, title, intro, topic['records'], topic.get('sourceCheckedAt', bundle['capturedAt']),
                topic['total'], topic['query'], str(topic['fromYear']), str(topic['toYear']))
