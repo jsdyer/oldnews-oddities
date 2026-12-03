@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 """Retain a small real LoC page-search shelf; all topics are editable in config."""
 import argparse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 from pathlib import Path
 import re
 import time
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
+from urllib.request import Request, urlopen
 from loc_http import read_loc
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://www.loc.gov/collections/chronicling-america/'
+GATEWAY = 'https://coolcode-visitor-api.jeffdyer.workers.dev/api/newspapers/search'
+PUBLIC_AGENT = 'CoolCode public data collector (+https://coolcode.ca/)'
 
 def validate_config(c):
     if not isinstance(c, dict) or c.get('schemaVersion') != 1 or not isinstance(c.get('topics'), list) or not c['topics']:
@@ -33,7 +37,31 @@ def validate_config(c):
     return c
 
 def source_url(topic, count):
-    return BASE + '?' + urlencode({'fo':'json','c':count,'sp':1,'st':'gallery','dl':'page','searchType':'advanced','qs':topic['query'],'ops':topic['operator'],'start_date':f"{topic['fromYear']}-01-01",'end_date':f"{topic['toYear']}-12-31"})
+    return BASE + '?' + urlencode({'c':count,'sp':1,'st':'gallery','dl':'page','searchType':'advanced','qs':topic['query'],'ops':topic['operator'],'start_date':f"{topic['fromYear']}-01-01",'end_date':f"{topic['toYear']}-12-31",'fo':'json','at':'results,pagination'})
+
+
+def read_topic(url, timeout):
+    request = Request(GATEWAY + '?' + urlsplit(url).query,
+                      headers={'User-Agent': PUBLIC_AGENT, 'Accept': 'application/json'})
+    try:
+        with urlopen(request, timeout=timeout) as response:
+            raw = response.read(4_000_001)
+        if len(raw) > 4_000_000:
+            raise ValueError('Newspaper gateway response exceeded its size limit')
+        envelope = json.loads(raw)
+        captured = datetime.fromisoformat(envelope['fetched_at'].replace('Z', '+00:00'))
+        now = datetime.now(timezone.utc)
+        if captured.tzinfo is None or not now - timedelta(hours=2) <= captured <= now + timedelta(minutes=1):
+            raise ValueError('Newspaper gateway response has an invalid acquisition time')
+        return envelope['data'], captured, hashlib.sha256(raw).hexdigest(), 'CoolCode newspaper gateway'
+    except HTTPError as error:
+        if error.code not in (502, 503, 504):
+            raise
+    except (URLError, TimeoutError):
+        pass
+    print('Newspaper gateway unavailable. Checking the original Library of Congress query.', flush=True)
+    raw = read_loc(url, timeout=timeout, limit=12_000_000, default_agent=PUBLIC_AGENT)
+    return json.loads(raw), datetime.now(timezone.utc), hashlib.sha256(raw).hexdigest(), 'Library of Congress'
 
 def safe_url(v, images=False):
     if not isinstance(v,str): return None
@@ -65,21 +93,25 @@ def collect(root=ROOT, if_changed=False):
     config_bytes=(root/'web/config.json').read_bytes()
     config=validate_config(json.loads(config_bytes)); digest=hashlib.sha256(config_bytes).hexdigest()
     dest=root/'web/data/shelf.json'
-    if if_changed and dest.exists() and json.loads(dest.read_text()).get('configSha256')==digest:
-        print('Configuration unchanged; retaining current shelf.');return
-    captured=datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z')
     topics=[]
     watchlist=root/'scripts/retained-watchlist.json'
     extra=json.loads(watchlist.read_text()) if watchlist.exists() else []
     all_topics=validate_config({**config,'topics':[*config['topics'],*extra]})['topics']
+    selection = hashlib.sha256(json.dumps(all_topics, sort_keys=True).encode()).hexdigest()
+    if if_changed and dest.exists():
+        saved=json.loads(dest.read_text())
+        if saved.get('configSha256')==digest and saved.get('topicsSha256')==selection:
+            print('Configuration unchanged; retaining current shelf.');return
+    times=[]
     for i,t in enumerate(all_topics):
         if i: time.sleep(max(4,config.get('minimumRequestIntervalSeconds',4)))
         url=source_url(t,config['pageSize']); print('Collecting '+t['id'],flush=True)
-        raw=read_loc(url,timeout=config['requestTimeoutSeconds'],limit=12_000_000,default_agent='CoolCode OldNewsOddities/1.0 (+https://coolcode.ca/oldnews-oddities/)')
-        records,total=normalize_response(json.loads(raw))
-        topics.append({'id':t['id'],'label':t['label'],'description':t['description'],'query':t['query'],'operator':t['operator'],'fromYear':t['fromYear'],'toYear':t['toYear'],'total':total,'records':records,'sourceUrl':url,'sourceSha256':hashlib.sha256(raw).hexdigest()})
+        data,captured,digest_source,transport=read_topic(url,config['requestTimeoutSeconds'])
+        records,total=normalize_response(data)
+        times.append(captured)
+        topics.append({'id':t['id'],'label':t['label'],'description':t['description'],'query':t['query'],'operator':t['operator'],'fromYear':t['fromYear'],'toYear':t['toYear'],'total':total,'records':records,'sourceUrl':url,'sourceSha256':digest_source,'sourceTransport':transport,'sourceCheckedAt':captured.isoformat()})
         print(f'  {len(records)} pages; {total} search matches',flush=True)
-    result={'schemaVersion':1,'capturedAt':captured,'configSha256':digest,'publisher':'Library of Congress / Chronicling America','topics':topics}
+    result={'schemaVersion':1,'capturedAt':min(times).astimezone(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z'),'configSha256':digest,'topicsSha256':selection,'publisher':'Library of Congress / Chronicling America','topics':topics}
     dest.parent.mkdir(exist_ok=True)
     temp=dest.with_suffix('.tmp');temp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');temp.replace(dest)
     print('Saved validated shelf.')

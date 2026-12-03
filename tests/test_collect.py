@@ -45,6 +45,24 @@ class CollectorTests(unittest.TestCase):
         from collect import collect
         with tempfile.TemporaryDirectory() as temporary:
             root=Path(temporary);(root/'web/data').mkdir(parents=True);(root/'web/config.json').write_text(json.dumps(self.config));out=root/'web/data/shelf.json';out.write_text('{"old":"capture"}');before=out.read_bytes()
-            with patch('collect.read_loc',side_effect=RuntimeError('LOC request failed')):
+            with patch('collect.read_topic',side_effect=RuntimeError('LOC request failed')):
                 with self.assertRaises(RuntimeError):collect(root)
             self.assertEqual(out.read_bytes(),before)
+
+    def test_gateway_preserves_original_acquisition_time(self):
+        from datetime import datetime, timedelta, timezone
+        from io import BytesIO
+        from unittest.mock import patch
+        from collect import read_topic
+        captured = datetime.now(timezone.utc) - timedelta(minutes=20)
+        payload = {'fetched_at': captured.isoformat(), 'data': {'results': [], 'pagination': {'of': 0}}}
+        with patch('collect.urlopen', return_value=BytesIO(json.dumps(payload).encode())) as opened:
+            data, stamp, digest, transport = read_topic(source_url(self.config['topics'][0], 12), 10)
+            self.assertEqual((data, stamp), (payload['data'], captured))
+            self.assertEqual(len(digest), 64)
+            self.assertIn('gateway', transport)
+            self.assertEqual(opened.call_args.args[0].get_header('User-agent'), 'CoolCode public data collector (+https://coolcode.ca/)')
+        payload['fetched_at'] = (captured - timedelta(days=2)).isoformat()
+        with patch('collect.urlopen', return_value=BytesIO(json.dumps(payload).encode())):
+            with self.assertRaisesRegex(ValueError, 'acquisition time'):
+                read_topic(source_url(self.config['topics'][0], 12), 10)

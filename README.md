@@ -147,6 +147,8 @@ The separate schedule guard remains a mitigation, not a scheduling guarantee. Th
 
 ## Optional Library of Congress exemption header
 
+Scheduled shelves use the same newspaper gateway and search parameters as the interactive tool. Each shelf saves the upstream acquisition time returned by the gateway, its original LOC search URL and a digest of the acquisition response. The collection date is the oldest acquisition among its shelves. When the gateway times out or returns a temporary server error, the collector tries the official search directly. The saved collection is replaced only after every configured topic and the retained watchlist validate.
+
 If the Library has issued an access-exemption User-Agent, add an **Actions repository secret** named `LOC_USER_AGENT` under **Settings → Secrets and variables → Actions → New repository secret**. The value is the exact one-line value supplied by the Library: email, one space, then the supplied token. Do not include `LOC_USER_AGENT=`, `User-Agent:`, quotes, a JSON object or a newline. Never put the value in `web/`, `config.json`, a commit, an Actions variable or a browser request.
 
 The workflow passes this secret only to `scripts/collect.py`. `scripts/loc_http.py` sends it only to HTTPS `loc.gov` or `www.loc.gov` on the normal HTTPS port. All redirects are rejected before any private header is forwarded. Network errors use sanitized messages; raw response bodies and headers are not logged. A response echoing the header or token is discarded before it could become a published capture. Without this optional secret, the collector uses its ordinary public User-Agent; it may still encounter the provider's verification challenge.
