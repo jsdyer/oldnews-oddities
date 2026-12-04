@@ -95,9 +95,16 @@ The [current Chronicling America API](https://www.loc.gov/apis/additional-apis/c
 is the loc.gov JSON API; the legacy API was retired in 2025.
 [Current API limits](https://www.loc.gov/apis/json-and-yaml/working-within-limits/)
 state 20 JSON requests per minute; the app submits only explicit searches with
-at least four seconds between starts and no automatic retry storm. API requests
+at least four seconds between starts. API requests
 can be slow or blocked during heavy load. The Library explicitly warns that even
 requests below its limit may receive HTTP 429 or HTML verification pages. CoolCode shares request pacing across both newspaper tools. Earlier results and clippings remain available when a request fails.
+
+If the Library returns a temporary HTTP 502, 503 or 504, the browser can repeat
+the same search once after eight seconds. Both attempts share the original
+time limit. The browser skips the retry when time is short, the service sends
+a Retry-After header, or the Library requests verification. Rate limits also
+stop the search. Each attempt goes through the shared service, so recovery
+leaves the first failure eligible for logging. Results can come from its cache.
 
 Live requests use the documented `at=results,pagination` projection to avoid
 unneeded response fields. This reduces payload size; it does not remove upstream

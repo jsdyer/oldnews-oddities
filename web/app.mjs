@@ -1,5 +1,5 @@
 import {showSavedSearch} from './saved-search.mjs';
-import {searchNewspapers} from './newspaper-search.mjs';
+import {searchNewspapers} from './newspaper-search.mjs?v=20261204-retry';
 import {MANIFEST_URL,sharedManifest,sharedCaptures,headlineQueryLink,readSharedJSON} from './shared-collection.mjs';
 import {searchSpec,searchUrl,normalizeResponse,textUrl,matchedExcerpt,filterRecords,csv,receipt,importLibraryResults,searchError} from './model.mjs';
 const $=id=>document.getElementById(id);
@@ -22,11 +22,15 @@ function updateProviderLink(){try{setRecoveryLinks(searchSpec($('query').value,$
 function busy(value){requestPending=value;$('searchSubmit').disabled=value;$('searchSubmit').textContent=value?'Searching the archive…':'Search newspaper pages';$('more').disabled=value;$('importLibrary').disabled=value;for(const b of $('topics').children)b.disabled=value;}
 async function search(nextPage=false){if(requestPending)return;let spec;try{spec=nextPage?current:searchSpec($('query').value,$('operator').value,$('fromYear').value,$('toYear').value);}catch(e){status(e.message);return;}
   const interval=Math.max(4,config.minimumRequestIntervalSeconds||4)*1000;if(Date.now()-lastRequest<interval){status('Please leave a few seconds between searches to respect the library’s API limit.');return;}
-  const next=nextPage?page+1:1;if((next-1)*config.pageSize>=100000){status('The Library of Congress limits deep paging to 100,000 matches. Narrow the phrase or date range to continue.');return;}const url=searchUrl(spec,config.pageSize,next);setRecoveryLinks(spec,next);busy(true);lastRequest=Date.now();status(`Searching the Library of Congress. This can take up to ${config.requestTimeoutSeconds||90} seconds; your current shelf remains below.`);
+  const next=nextPage?page+1:1;if((next-1)*config.pageSize>=100000){status('The Library of Congress limits deep paging to 100,000 matches. Narrow the phrase or date range to continue.');return;}const url=searchUrl(spec,config.pageSize,next);setRecoveryLinks(spec,next);busy(true);status(`Searching the Library of Congress. This can take up to ${config.requestTimeoutSeconds||90} seconds; your current shelf remains below.`);
   const captures=shelf.topics.map(t=>({records:t.records,capturedAt:t.sourceCheckedAt||shelf.capturedAt,query:{query:t.query,operation:t.operator}}));
   const fallbackQuery={query:spec.query,operation:spec.operator,start:spec.fromYear+'-01-01',end:spec.toYear+'-12-31'};
   showSavedSearch($('saved-fallback'),captures,fallbackQuery,false);
-  try{const result=await searchNewspapers(url,AbortSignal.timeout((config.requestTimeoutSeconds||90)*1000));const data=normalizeResponse(result.data);const known=new Map((nextPage?records:[]).map(r=>[r.id,r]));for(const r of data.records)known.set(r.id,r);records=[...known.values()];page=next;live=true;if(data.records.length)$('saved-fallback').hidden=true;current={...spec,total:data.total,mode:'live',retrievedAt:result.fetched_at,sourceUrl:url};$('filter').value='';$('spotlight').hidden=true;$('shelfTitle').textContent=`Your search: ${spec.query}`;$('topicDescription').textContent='Search matches from the original newspaper collection. Check the scan before treating a report as a fact.';for(const b of $('topics').children)b.setAttribute('aria-pressed','false');status(`Live search complete · ${records.length} pages loaded. The source reports ${data.total.toLocaleString()} matching pages.`);render();}
+  try{const timeoutMs=(config.requestTimeoutSeconds||90)*1000;
+  const result=await searchNewspapers(url,AbortSignal.timeout(timeoutMs),{
+    onStatus:status, onStart:()=>{lastRequest=Date.now();},
+    minimumIntervalMs:interval, timeoutMs
+  });const data=normalizeResponse(result.data);const known=new Map((nextPage?records:[]).map(r=>[r.id,r]));for(const r of data.records)known.set(r.id,r);records=[...known.values()];page=next;live=true;if(data.records.length)$('saved-fallback').hidden=true;current={...spec,total:data.total,mode:'live',retrievedAt:result.fetched_at,sourceUrl:url};$('filter').value='';$('spotlight').hidden=true;$('shelfTitle').textContent=`Your search: ${spec.query}`;$('topicDescription').textContent='Search matches from the original newspaper collection. Check the scan before treating a report as a fact.';for(const b of $('topics').children)b.setAttribute('aria-pressed','false');status(`Live search complete${result.retried?" after one retry":""} · ${records.length} pages loaded. The source reports ${data.total.toLocaleString()} matching pages.`);render();}
   catch(error){
     showSavedSearch($('saved-fallback'),captures,fallbackQuery);
     status(`${searchError(error)} Your previous results and clippings are unchanged. Use the original search link, or expand Import Library of Congress results below to work with a saved JSON response.`);$('recovery').open=true;}finally{busy(false);render();}}

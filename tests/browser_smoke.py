@@ -47,11 +47,26 @@ def main():
                 assert page.locator("#exportJSON").is_disabled()
                 captured = json.loads((ROOT / "web/data/shelf.json").read_text())["topics"][0]["records"][0]
                 mock = {"results": [{"page_id": captured["id"], "url": captured["url"], "date": captured["date"], "title": captured["title"], "image_url": [], "description": [], "location_city": [captured["city"]], "location_state": [captured["state"]]}], "pagination": {"of": 1, "total": 1}}
-                page.route("https://coolcode-visitor-api.jeffdyer.workers.dev/api/newspapers/search**", lambda route: route.fulfill(status=200, content_type="application/json", body=json.dumps({"fetched_at":"2026-11-25T12:00:00Z","data":mock})))
+                attempts = []
+
+                def temporary_failure(route):
+                    attempts.append(route.request.url)
+                    if len(attempts) == 1:
+                        route.fulfill(status=503, json={"error": {
+                            "code": "loc_http_503",
+                            "message": "The Library of Congress returned HTTP 503 for this search."
+                        }})
+                    else:
+                        route.fulfill(status=200, content_type="application/json", body=json.dumps({"fetched_at":"2026-11-25T12:00:00Z","data":mock}))
+
+                page.route("https://coolcode-visitor-api.jeffdyer.workers.dev/api/newspapers/search**", temporary_failure)
                 assert page.locator("#query").is_visible()
                 page.locator("#query").fill("mechanical man")
                 page.locator("#searchSubmit").click()
+                page.wait_for_function("document.querySelector('#status').textContent.includes('HTTP 503')")
                 page.wait_for_function("document.getElementById('status').textContent.includes('Live search complete')")
+                assert len(attempts) == 2 and attempts[0] == attempts[1]
+                assert "after one retry" in page.locator("#status").inner_text()
                 assert page.locator(".record").count() == 1
                 assert "mechanical man" in page.locator("#shelfTitle").inner_text()
                 # A failed custom search preserves the live page and existing clippings.
