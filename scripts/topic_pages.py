@@ -24,9 +24,9 @@ def topic_page(tool, folder, slug, title, intro, topic, records, source_date, so
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · CoolCode</title><meta name="description" content="{escape(intro,quote=True)}">
-<link rel="canonical" href="{canonical}"><link rel="stylesheet" href="../../topics.css">
+<link rel="canonical" href="{canonical}"><link rel="icon" type="image/svg+xml" href="../../press.svg"><link rel="stylesheet" href="../../topics.css">
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script></head>
-<body data-tool="{tool['id']}"><main><nav><a href="../../">{escape(tool['title'])}</a> · <a href="https://coolcode.ca/">CoolCode</a></nav>
+<body data-tool="{tool['id']}"><main><nav><a href="../../"><img src="../../press.svg" width="36" height="36" alt=""> {escape(tool['title'])}</a> · <a href="https://coolcode.ca/">CoolCode</a></nav>
 <h1>{escape(title)}</h1><p>{escape(intro)}</p><a class="action" href="../../?capture={topic}#search">Open this search and change filters</a>
 <h2>Newspaper pages</h2><p>Search phrase <strong>{escape(source_query)}</strong> · {escape(start)} to {escape(end)}.
 The Library reported {int(source_total):,} matches on {escape(source_date[:10])}. This capture includes {len(citations)} linked pages.</p>

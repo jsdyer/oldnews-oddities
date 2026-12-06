@@ -3,3 +3,25 @@
 #recovery{margin:1rem 0 2rem}#recovery label{display:block;margin-top:1rem}#recovery input{width:100%;max-width:100%;min-width:0}#recovery li{margin:.7rem 0}#recovery a,#import-note{overflow-wrap:anywhere}
 
 #sharedControls{display:flex;flex-wrap:wrap;align-items:end;gap:1rem;margin-top:1rem}#sharedControls[hidden]{display:none}#sharedControls label{flex:1;min-width:0}#sharedCapture{width:100%;max-width:100%}#sharedStatus{overflow-wrap:anywhere}
+
+header { align-items: center; padding-block: .8rem; border-bottom: 4px double var(--accent); }
+.brand { display: inline-flex; align-items: center; gap: .65rem; font: bold 1.4rem/1.15 var(--serif); }
+header nav { flex-wrap: wrap; }
+.hero { padding-block: 1.6rem; gap: 2rem; border-bottom: 4px double var(--line); }
+h1 { font-size: clamp(2.2rem, 4.2vw, 4.1rem); margin-bottom: .6rem; }
+.intro { margin-bottom: .8rem; font-size: 1rem; }
+.hero .button { padding: .45rem .9rem; }
+.hero .button + p { display: inline-block; margin: .5rem 0 0 .7rem; font-size: .9rem; }
+.edition { padding: .6rem 0 .6rem 1.5rem; }
+#explore { padding-block: 1.3rem; }
+.section-heading { margin-bottom: .9rem; }
+.topics { gap: .45rem; }
+.topics button { padding: .5rem .85rem; border-radius: .25rem; }
+@media (max-width: 650px) {
+  .hero { padding-block: 1rem; }
+  .hero .button + p { display: block; margin-left: 0; }
+  header nav { gap: .8rem; font-size: .85rem; }
+  .section-heading { gap: .45rem; }
+}
+.brand::before { content: ""; width: 36px; height: 36px; flex: none; background: url("./press.svg") center/contain no-repeat; }
+.edition .stamp { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }

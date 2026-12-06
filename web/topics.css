@@ -10,3 +10,5 @@ h2 { margin-top:2rem; }
 ol { padding-left:1.5rem; }
 ol li { padding:.7rem .25rem; border-top:1px solid #405259; }
 ol span { display:block; color:#c5d2d2; font-size:.9em; }
+
+nav img { vertical-align: middle; margin-right: .35rem; }
