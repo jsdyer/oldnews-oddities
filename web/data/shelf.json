@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-23T11:33:54Z",
-  "collectionCheckedAt": "2026-12-23T11:37:19Z",
+  "capturedAt": "2026-12-23T16:46:04Z",
+  "collectionCheckedAt": "2026-12-23T16:49:44Z",
   "configSha256": "f7c6c21b234ecc304f93e16c22ecfa98ced47f13852ebdd589e2e18589231ad5",
   "topicsSha256": "905343e8b4f7db4c55846b3cfae2f3d69426a893c76be5f2c0b9c1544a4701eb",
   "publisher": "Library of Congress / Chronicling America",
@@ -14,40 +14,8 @@
       "operator": "PHRASE",
       "fromYear": 1800,
       "toYear": 1930,
-      "total": 90,
+      "total": 22,
       "records": [
-        {
-          "id": "sn85038485-1909-12-23-ed-1-0824",
-          "title": "Image 1 of The Birmingham age-herald (Birmingham, Ala.), December 23, 1909",
-          "date": "1909-12-23",
-          "url": "https://www.loc.gov/resource/sn85038485/1909-12-23/ed-1/?sp=1&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_gaston_ver01:data:sn85038485:00340583917:1909122301:0824/full/pct:6.25/0/default.jpg#h=440&w=316",
-          "paper": "the birmingham age-herald (birmingham, ala.) 1902-1950",
-          "city": "birmingham",
-          "state": "alabama",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "THE BIRMINGHAM AGEHERALD_ VOLUME YYITY o BIRMINGHAM ALABAMA THURSDAY DECEMBER 23 1903 10 PAGES NUMBER 231 Defiant Manifesto Is Published By Zelaya Former President of Nicaragua Resents Interference of United States VICTORY Of ESTRADAS FORCES IS COMPLETE n Newa of the Battle at Rama Shows That the Government Forces Lost Heavily at the Hands of Insurgents Managua Nicaragua December 22Ex President Zelaya today Issued a man ifesto declaring that his surrender of the presidency was caused by a desire to save Nicaragua the humiliation of out I rages threatened by a powerful foreign 5 nation which was now Inaugurating a I decisive Influence over the destiny of r Nicaragua Because of hit reslatance against the r Imposition of tutelage which was the forerunner of the conversion of the Latin nations of this continent Into dependen cies of the United States he had In curred the hatred of that gover",
-          "lccn": "sn85038485",
-          "page": "1"
-        },
-        {
-          "id": "sn98060264-1913-03-20-ed-1-0271",
-          "title": "Image 4 of Valdez daily prospector (Valdez, Alaska), March 20, 1913",
-          "date": "1913-03-20",
-          "url": "https://www.loc.gov/resource/sn98060264/1913-03-20/ed-1/?sp=4&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_eskimocurlew_ver02:data:sn98060264:00279525759:1913032001:0271/full/pct:6.25/0/default.jpg#h=391&w=288",
-          "paper": "valdez daily prospector (valdez, alaska) 1905-1918",
-          "city": "valdez",
-          "state": "alaska",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "WHAT IS DOING AT HIE CAPITOL Rodens EightHour Law Causing Much CommentRay and Collins Worried Juneau March 20The Roden 8hour bill for miners which is fathered in Hie House by Thomas iaffney of Nome is causing con siderable comment in Southeast ern Alaska where many of the mines are working men ten and twelve hour shifts The manag er of one of the largest mines in this section is in favor of the bill in part but none of the operators will support it in its entirely Representative Shoups bill providing compulsory attendance at schools of the children of the territory has passed Hie House and is now in the Senate The fisheries commit tees of both houses will hedd a hearing J m March 29th on the aul iIisli trap bill The cannery companies are lighting the bill as they claim j it would require more men to catch the same amount of lisli 1110 11111111 LOO I If niur till taxation will meet March ",
-          "lccn": "sn98060264",
-          "page": "4"
-        },
         {
           "id": "sn83030193-1911-10-09-ed-1-1064",
           "title": "Image 7 of The evening world (New York, N.Y.), October 9, 1911, (Night Edition)",
@@ -65,116 +33,36 @@
           "page": "7"
         },
         {
-          "id": "sn83045487-1916-02-05-ed-1-1730",
-          "title": "Image 7 of The day book (Chicago, Ill.), February 5, 1916, (LAST EDITION)",
-          "date": "1916-02-05",
-          "url": "https://www.loc.gov/resource/sn83045487/1916-02-05/ed-1/?sp=7&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_hotel_ver01:data:sn83045487:00280761357:1916020501:1730/full/pct:12.5/0/default.jpg#h=334&w=231",
-          "paper": "the day book (chicago, ill.) 1911-1917",
-          "city": "chicago",
-          "state": "illinois",
+          "id": "sn87065567-1897-05-13-ed-1-0265",
+          "title": "Image 3 of The Free press (Poplarville, Miss.), May 13, 1897",
+          "date": "1897-05-13",
+          "url": "https://www.loc.gov/resource/sn87065567/1897-05-13/ed-1/?sp=3&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_flint_ver01:data:sn87065567:00383344360:1897051301:0265/full/pct:6.25/0/default.jpg#h=381&w=249",
+          "paper": "the free press (poplarville, miss.) 1890-19??",
+          "city": "poplarville",
+          "state": "mississippi",
           "language": [
             "english"
           ],
-          "ocrExcerpt": "I xvntrmm m WW Ji ttorttoKntan mmam i ifnriM of city collector Say Porsberg is the best collector city ever had Mary Stepart 13 held by Kenosha police as expert forger Girls moth er held for passing checks Federal grand jury adjourned yes terday after returning indictment against 11 men Roy Shields arrested in restaurant at 67 W Madison for carrying gun Found by police in kitchen disguised as cook stirring soup Geo Robbins head of the Armour Car lines filed petition to adopt Hel en Wylde 17 his wifes daughter by former marriage Paul Johnson 16 office boy of Consolidated Coal Co confessed to forging two checks Detectives questioned him because he dressed so well Wm Gilboy acting conductor of Wabash railroad killed and Roy Hodges injured when train backed in on another in Polk st depot Snow Btorm blamed for collision Toboggan slides to be opened in Garfield Humboldt and Douglas parks today",
-          "lccn": "sn83045487",
-          "page": "7"
+          "ocrExcerpt": "TOWN AND COUNTY POPLABVILLB MARKET COBBKCTED WBEKLT Jaeou SSSSwdflM per set Bulk Pork Cotton Corn Coffee Chicken gff Floor Lard Sugar Wool 67 7 SO 64 6 60 12415 160300 10 5J7 649 6 14 rh following schedule went ini effect Sunday May 2nd 1897 o 3 gonthbonnd cine 737 p m i southbound due 909 a m 2 northbound due 737 p m 4 northbound due 1019 a m 33 southbound due 1130 a m 334 northbound duo 1130 a m beTBUB Jbon moot be true thyself If thou the truth wouldst teach The soul must overflow If thou Anothers soul wouldst reach Id needs the overflow of heart To give the lips full speech Think truly and thy thoughts Shall the worlds famine feed Live truly and each word of thine Shall be a fruitful seed Live truly and thy life shall be A ereat and noble creed 6 U Bonar The little folks are enjoying mul berries The blackberry crop is very promising Remember your Free Press does when you sell your wo",
+          "lccn": "sn87065567",
+          "page": "3"
         },
         {
-          "id": "sn83030214-1909-06-06-ed-1-0089",
-          "title": "Image 22 of New-York tribune (New York [N.Y.]), June 6, 1909",
-          "date": "1909-06-06",
-          "url": "https://www.loc.gov/resource/sn83030214/1909-06-06/ed-1/?sp=22&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_haiti_ver02:data:sn83030214:0017503951A:1909060601:0089/full/pct:3.125/0/default.jpg#h=259&w=183",
-          "paper": "new-york tribune (new york [n.y.]) 1866-1924",
-          "city": "new york",
-          "state": "new york",
+          "id": "sn86074053-1910-02-24-ed-1-0347",
+          "title": "Image 8 of The Brandon news (Brandon, Miss.), February 24, 1910",
+          "date": "1910-02-24",
+          "url": "https://www.loc.gov/resource/sn86074053/1910-02-24/ed-1/?sp=8&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_flint_ver01:data:sn86074053:00383344426:1910022401:0347/full/pct:3.125/0/default.jpg#h=328&w=225",
+          "paper": "the brandon news (brandon, miss.) 1892-1961",
+          "city": "brandon",
+          "state": "mississippi",
           "language": [
             "english"
           ],
-          "ocrExcerpt": "NEWYORK DAILY TRIBUNE SUNDAY JUNE 6 1909 AN AERIAL BATTLE OF THE FUTURE The scene depicted by our artist may soon be well within the bounds of possibility for Ger many alread possessesin the Zeppelinan airship is B of crossing over to England sailing before the easterly winds which blow al most continuously across the North Sea for the three spring months of the year The Zeppelin could carry enough explosives to destroy the WAIT MR TAFTS SIGNAL a n wiil claim them for the greater part of the sum mer and they will as usual entertain many parties from the North The estate is situated a few miles from Nashville and near Travellers Rest the girlhood home of Mrs Dickinson where as Miss Martha Maxwell Overton she was a belle of that part of the country Belle Meade is as famed for its splendid horses and cattle as for the hospitality of its owner and 13 one of the most beautiful sunaner homes p",
-          "lccn": "sn83030214",
-          "page": "22"
-        },
-        {
-          "id": "sn83030214-1909-06-06-ed-1-0084",
-          "title": "Image 17 of New-York tribune (New York [N.Y.]), June 6, 1909",
-          "date": "1909-06-06",
-          "url": "https://www.loc.gov/resource/sn83030214/1909-06-06/ed-1/?sp=17&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_haiti_ver02:data:sn83030214:0017503951A:1909060601:0084/full/pct:3.125/0/default.jpg#h=259&w=183",
-          "paper": "new-york tribune (new york [n.y.]) 1866-1924",
-          "city": "new york",
-          "state": "new york",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "NEWYORK DAILY TRIBUNE SUNDAY JUNE 6 1909 _ Aluminium 3 Sheer Bracing every 43 f Fortwon gf ship which er A Ee CASRN Na Se we a Gat so LAW Fossage YAR Panes I00 2 x Fo De Port Stern EARNS g st Aropeler _ rnd a oo ReTTilIONs fo grve sticrngin 3 1 3 sr dow COTTON FABRIC N F 358s encouniers FT DreEsSSare J Vapour from 7 covered 5 J s Ae od 7 J Dont wil communication cords Stern boat car engine TOrwarc Pod Cr y 20 bermeen cars with engine 281 long wiih eagine 4 Pa Th EB Dipping planes Petra Supply Dipping planas SECTIONAL VIEW OF THE ZEPPELIN AIRSHIP SHOWING THE ARRANGEMENT OF THE INTERNAL BALLOONS WHICH SUPPORT IT The Zeppelin airship is not composed of one single elongated gasbag as might be supposed from its external appearance It is really supported in the air by seventeen separate balicons inciosed within a complex aluminum framework over which a stout outer covering of rubberized cotton",
-          "lccn": "sn83030214",
-          "page": "17"
-        },
-        {
-          "id": "sn84026749-1909-12-23-ed-1-0547",
-          "title": "Image 14 of The Washington times (Washington [D.C.]), December 23, 1909, (Last Edition)",
-          "date": "1909-12-23",
-          "url": "https://www.loc.gov/resource/sn84026749/1909-12-23/ed-1/?sp=14&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:dlc:batch_dlc_victor_ver02:data:sn84026749:100492581:1909122301:0547/full/pct:3.125/0/default.jpg#h=357&w=280",
-          "paper": "the washington times (washington [d.c.]) 1902-1939",
-          "city": "washington",
-          "state": "district of columbia",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "THOUSANDS WATCH MYSTERIOUS AERO l Worcester Citizens Are Con vinced Townsman Is the Foremost Aviator EB ir SKIPPING ROPE TRAVELS RAPIDLY AT GREAT HEIGHT Other Than That They Know Noth ing of Machine Tillinghast Secretive WORCESTER Mass Dec 23 Firmly convinced that thelr townsman Wallace E Tillinghast is the foremost aviator of the age 20M Worcester people who l2st night saw a mysterious airship cir cle and hover over this city are today Awaiting his return from his nocturnal flight eager to atone for their jeers when he recently declared he had flown to New York and returned No one today absolutely knows that It was Tillinghast who made the flignt But no one doubts t They do know however that some alrship poised and Ewung nawklike over the city at a height of about 150 feet Where Tillinghast keeps his aerial machine is still a dead secret For three nights recently the speedometer on his ",
-          "lccn": "sn84026749",
-          "page": "14"
-        },
-        {
-          "id": "sn95070058-1909-12-24-ed-1-0183",
-          "title": "Image 1 of The Norfolk weekly news-journal (Norfolk, Neb.), December 24, 1909",
-          "date": "1909-12-24",
-          "url": "https://www.loc.gov/resource/sn95070058/1909-12-24/ed-1/?sp=1&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_hershey_ver01:data:sn95070058:00206538594:1909122401:0183/full/pct:6.25/0/default.jpg#h=450&w=362",
-          "paper": "the norfolk weekly news-journal (norfolk, neb.) 1900-19??",
-          "city": "norfolk",
-          "state": "nebraska",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "THE NORFOLK WEEKLY NEWS JOURNAL NORFOLK NEBRASKA PlUDAY DECMJMUKH 24 J90D eto TO MARCH ON THE CAPITA GENERAL ESTRADA TO STAR MOVE ON MADRIZ FORCES WILL TRY TO CAPTURE MANAGU General Eotrada Believes the Zelaya Forces Have Been Removed Fror All Consideration by Sweeping VI tory at Rama Feeds Prisoners We BluciloldB Doc 23 Gouornl Ei trada It Is Biiltl today will Immedlnt ly nsBUino the offonHlvo against tl government of President Mndrlz Tli insurgent Icndor holds Unit tlio 55cla an element was removed from consli oration In the swooping bnttlo of n inn The march on Mnnnguu Is b liuvcd to bo Imminent The prisoners captured at Ran hava bcon well fed and all who no OBpouso the cause of Estrada will ft nnned and enrolled In the ranks the insurgents The details of Estradas flghtlr campaign are not nuido known but Is understood his movement on M naugua will bo by way of Groytow which ho expects",
-          "lccn": "sn95070058",
-          "page": "1"
-        },
-        {
-          "id": "2010270509-1909-12-30-ed-1-0624",
-          "title": "Image 7 of The frontier (O'Neill City, Holt County, Neb.), December 30, 1909",
-          "date": "1909-12-30",
-          "url": "https://www.loc.gov/resource/2010270509/1909-12-30/ed-1/?sp=7&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_keithsbear_ver03:data:2010270509:00393345809:1909123001:0624/full/pct:6.25/0/default.jpg#h=412&w=287",
-          "paper": "the frontier (o'neill city, holt county, neb.) 1880-1965",
-          "city": "o'neill",
-          "state": "nebraska",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "CENTRAL AMERICA IN WORST BATTLE EF LONG HISTORY They Are Taken Prisoner When Troops of Fallen Dictator Give Up Fight 44 4 444444 4 444444444444 4 4 4 MADRIZ IS REPORTED 4 4 TO HAVE JUMPED NEW 4 4 PRESIDENTIAL BILLET 4 4 4 4 Washington Dec 27The ru 4 4 nor qained currency here today 4 4 that Madriz the new president 4 4 of Nicaragua had resigned It 4 4 could not be verified Estrada 4 4 adherents here have received 4 4 written word to that effect how 4 4 ever 4 4 The transport Prairie now at 4 4 Colon has been ordered to take 4 4 on board 5000 worth of sup 4 4 plies secured by funds of the 4 4 American Red Cross for the re 4 4 lief of soldiers on both sides 4 4 wounded in the battle of Rama 4 4 t4 Bluefield Nicaragua Dec 27The details of the battle of Rama are now known The victory of the Insurgents was as complete as had been claimed by them After two days of fighting the fiercest that Ce",
-          "lccn": "2010270509",
-          "page": "7"
-        },
-        {
-          "id": "sn89053283-1897-04-14-ed-1-0490",
-          "title": "Image 1 of The Dawson news (Dawson, Ga.;Dawson, Georgia), April 14, 1897",
-          "date": "1897-04-14",
-          "url": "https://www.loc.gov/resource/sn89053283/1897-04-14/ed-1/?sp=1&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:gu:batch_gu_abby_ver02:data:sn89053283:00517177015:1897041401:0490/full/pct:3.125/0/default.jpg#h=312&w=195",
-          "paper": "the dawson news (dawson, ga.;dawson, georgia) 1889-current",
-          "city": "dawson",
-          "state": "georgia",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "THE DAWSON NEWS By E L Rainey hargest and Best R g i I R A Look Will Convince selected Stock of Goods You and We Invite SoiEm eO R S 1 Ever BFOUghttO Dawson VYV VVVVVVVY VYV VYV VYV VY VYV VYV Y You to Ca Ry s G e UR NEW SPRING STOCK IS NOW READY FOR INSPECTION C have all the new style novelties in Lawns Muslins Percales Organdies Dimities Mull and many other Beautiful Wash Fabrics Also a full line of landsmnc Wool Dress and Skirt Patterns In fact our Dress Goods Department is complete in gvery particular Ladies Shirt Waists Gloves Husiery wderwear Coliarsand Cuffs and many other summer artictles will be found there We are catering especially to the wants of the ladies and will appreci e acallfrom them We havye just received J A Complete Ling of Mens and Boys Clothing Shoes and Hats and Furnishing G oods 4 have marked them down to the lowest figures We want you to come and look at our st",
-          "lccn": "sn89053283",
-          "page": "1"
+          "ocrExcerpt": "HOLIDAY WARES We are prepared fora big Holiday J Trade and wish to invite our friends and customers to visit our store and 1 examine our extensive line of goods especially desirable for the Holiday Season Our stock is absolutely new throughout and we feel sure that the most fastioious can find what they wish C A RICHARDSON Co 417 Cast Capitol Street JACKSON MISS Furniture Stoves Sewing Machines and Organs Our stock is completeeverything for furnish ing house and kitchen from the modest ar ticle to the most expensive and at the lowest prices Our location on South State St at the corner of Pearl St makes it most convenient for Rankin County customers We want your trade The Smith Company Jackson Miss Avery Plows Who doesnt know Avery when plow is mentioned Every year Avery improves his plows and this he has been doing for a quarter of a century Get the benefit of this great mind working alw",
+          "lccn": "sn86074053",
+          "page": "8"
         },
         {
           "id": "sn83045462-1925-01-06-ed-1-0250",
@@ -193,26 +81,138 @@
           "page": "21"
         },
         {
-          "id": "sn2008058232-1916-03-08-ed-1-0123",
-          "title": "Image 1 of The Seward gateway (Seward, Alaska), March 8, 1916",
-          "date": "1916-03-08",
-          "url": "https://www.loc.gov/resource/sn2008058232/1916-03-08/ed-1/?sp=1&q=mysterious+airship",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_harborseal_ver04:data:sn2008058232:00279525838:1916030801:0123/full/pct:3.125/0/default.jpg#h=380&w=271",
-          "paper": "the seward gateway (seward, alaska) 1914-1917",
-          "city": "seward",
-          "state": "alaska",
+          "id": "sn93055779-1909-08-12-ed-1-1166",
+          "title": "Image 2 of The Cairo bulletin (Cairo, Ill.), August 12, 1909",
+          "date": "1909-08-12",
+          "url": "https://www.loc.gov/resource/sn93055779/1909-08-12/ed-1/?sp=2&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:iune:batch_iune_jump_ver01:data:sn93055779:00295873139:1909081201:1166/full/pct:6.25/0/default.jpg#h=431&w=328",
+          "paper": "the cairo bulletin (cairo, ill.) 1???-1928",
+          "city": "cairo",
+          "state": "illinois",
           "language": [
             "english"
           ],
-          "ocrExcerpt": "__ THE WEATHER The Great ALASKAN JlPMPiUlJP ms DAILY l L 1 __ v LARGEST ALASKAN CIRCULATION ItKINO RESULTS IUUIISHED DAILY EXCM I SUNDAY _ GERMANY STILL CLAIMING GAINS IN GREAT STRUGGLE AROUND VERDUN Vi FIGHTING AT VERDUN i PARIS March 8Heavy artillery fighting took place last night on both banks of the Heuse some distance from Verdun The situation north of Veruun is unchanged butj it is believed that the Germans are preparing to capture j Geose and Headmans hills GERMANS WIN POSITIONS BERLIN March 8The capture of Forges Regne ville Rabin aiuj Cumieres heights has been officially an1 nounced The last named place is seven miles from Ver dun Ten cannon 3300 men and 58 officers were taken prisoners awful explosion NIAGARA FALLS X Y March 8One is dead and several are missing as the result of a series of explosions in the plant of the Niagara Falls Electro C ompany toda The plant was manufact",
-          "lccn": "sn2008058232",
+          "ocrExcerpt": "1 7 V V 4i r THE CAIRO BULLETIN THURSDAY MORNING AUGUST 12 1909 NEWS FROM OUR NEIGHBORS tii vi t i mmimiirrnn rrtTrrrrsmiTYvt r MOUND CITY August A lairaehpWy came up from Cairo n h Adolfili Monday eveninR and nt 8Wt M ne ln the city It was composed oi hooui wp j Miiiu Mima connell Hazel I nsiillivan Mrs T ren mm OSMlllvan and Miss Fannie Cumings Caim shoppers Tuesday A corps of workers one man und three women under the superintend mfr f a number of teachers of Uw n Public school are thoroughly i Vii school building this pirnuiup week in preparation for the County institute which will be in session hrp InriiiK the week beginning August 23d The teachers must He commended for their untiring devo tion to overseing the work Cbas Estes who spent Sunday with his mother Mrs Clara Estes on Fourth street returned Monday to Me tropolis where he has estaonsnea a branch Steger Piano store T B Stebbl",
+          "lccn": "sn93055779",
+          "page": "2"
+        },
+        {
+          "id": "sn99068116-1897-04-15-ed-1-0989",
+          "title": "Image 4 of Reporter and farmer (Webster, Day County, Dakota [S.D.]), April 15, 1897",
+          "date": "1897-04-15",
+          "url": "https://www.loc.gov/resource/sn99068116/1897-04-15/ed-1/?sp=4&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_leek_ver02:data:sn99068116:00340581222:1897041501:0989/full/pct:3.125/0/default.jpg#h=294&w=202",
+          "paper": "reporter and farmer (webster, day county, dakota [s.d.]) 188?-1946",
+          "city": "webster",
+          "state": "south dakota",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "UJ TtyyV A Reporter Farmer JOHN W ARTHUR Editor Thursday April 15 1897 The municipal fight will he short aad sharp A conundrum now goinv the local rounds is who s the citizen s com mittee B Col Fred D Grant has declined the appointment of Assistant Secre tarv of State J It is a poor town nowadays that cannot report a visit from the mysterious airship ExState Treasurer VST W Tay lor was released from the state pen itentiary yesterday having served his sentence less the good time earned I The ticket named at the Repub lican caucus last evening is strong and conservative worthy of the support of every citizen irrespective of party ITo judge by the reports which come from Kansas there must be something in the character of a popu list legislature to cause the corrupt lobbyist to flock about it much as the vulture hovers over the carrion of the plains Minneapolis Tribune An outcome of the rece",
+          "lccn": "sn99068116",
+          "page": "4"
+        },
+        {
+          "id": "sn84036220-1913-06-10-ed-1-0217",
+          "title": "Image 2 of Fergus County Democrat (Lewistown, Mont.), June 10, 1913",
+          "date": "1913-06-10",
+          "url": "https://www.loc.gov/resource/sn84036220/1913-06-10/ed-1/?sp=2&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_egret_ver02:data:sn84036220:00295861034:1913061001:0217/full/pct:6.25/0/default.jpg#h=448&w=319",
+          "paper": "fergus county democrat (lewistown, mont.) 1904-1919",
+          "city": "lewistown",
+          "state": "montana",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "Fergus County Democrat The Official Paper of Fergus County Tom Stout Publisher and Proprietor Entered at the postoffice at Lewis town Montana as secondclass matter Subscribers NoticeIn ordering your paper changed to a new address mention old address also to insure prompt delivery Subscribers failing to receive their papers will please notify this office Make checks and money orders payable to Fergus County Democrat SUBSCRIPTION One year__________ Six months Three months 250 __125 _ 75 For foreign subscriptions add postage MAKE LEWISTOWN A BETTER PLACE IN WHICH TO LIVE Lewistown Montana June 10 1913 COLLAPSE OF THE WAR SCARE The Japanese war scare has about worn itself out both in this country and Japan It has been made pretty plain to begin with that the action of the California legislature in pass ing the alien land law does not furnish a cause for war Gov Johnson and all of the Califor",
+          "lccn": "sn84036220",
+          "page": "2"
+        },
+        {
+          "id": "sn99068116-1897-05-06-ed-1-1008",
+          "title": "Image 7 of Reporter and farmer (Webster, Day County, Dakota [S.D.]), May 6, 1897",
+          "date": "1897-05-06",
+          "url": "https://www.loc.gov/resource/sn99068116/1897-05-06/ed-1/?sp=7&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_leek_ver02:data:sn99068116:00340581222:1897050601:1008/full/pct:3.125/0/default.jpg#h=294&w=202",
+          "paper": "reporter and farmer (webster, day county, dakota [s.d.]) 188?-1946",
+          "city": "webster",
+          "state": "south dakota",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "Awarded HonorsWorlds Fair WLsvdat Midwinter Fair F DR B cream baking I powi r l r Grape Cream of Tartar Powder Wears the standard Wit HLv mann wont u give me one BnTfaJnuus pies o Mini I aint meal for a month K yon think you cuuld make a Uh out of t o of my Pies marni I Jut do B u van eviilfint My pies are all EjiiJre Dc x iJfi Iiaiu BB Patent IrtMUed iW No llW issued Kies Boflin St llw tier Minn un taKnrdevice tor loti carriages Ed MBit liitrtar Imlutf Minn safely J Huies W Cole assignor ne W L Winans St rani Minn support Charles W Davison Minn mil joint Silas 1 SgjWynnj MinueJiDilLs Minn varla ItMJ and spsM dovtrp And St rud Mmn expanding Swan Olsn Ulen Minn nut William M Stone Minnenpo KiiM trademark watches Merwin Iahut Lawyer 910 Press BtiiLhug Si Paul Mmn Getting nt the lactt saitl H his 1 r fiiy son ftui we all do ah we please is the law iiijlv we phase what Is wrong dealing wrong",
+          "lccn": "sn99068116",
+          "page": "7"
+        },
+        {
+          "id": "sn84020645-1909-08-25-ed-1-0720",
+          "title": "Image 8 of The Montgomery advertiser (Montgomery, Ala.), August 25, 1909",
+          "date": "1909-08-25",
+          "url": "https://www.loc.gov/resource/sn84020645/1909-08-25/ed-1/?sp=8&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_jacobs_ver01:data:sn84020645:00513684319:1909082501:0720/full/pct:6.25/0/default.jpg#h=430&w=306",
+          "paper": "the montgomery advertiser (montgomery, ala.) 1885-1982",
+          "city": "montgomery",
+          "state": "alabama",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "JUDGES LIFE Aagr4 ED THAT BARBER MADE AT TEMPT TO KILL Bmu Jndge l IJeeaee aaghter to WeA Father U old to Hot EopIvH Decay Qunersvlllc Aufc 24 SpecialOn the charge of attempting To assassinate the Judge who lasued a license for the marriage of hie daughter a warrant has been lasud for the arrest of a Mr Carlton a barber of this place Judge Crter last week Issued a 11 eeoae for the marriage of Ed Anderson and Mias Carlton This is said to have angered the girls father It Is charged that a unique decoy planned oy him to accomplish hla purpose was thwarted by a friend of the judge A telephone message recently brought the Information to the Judge that two young persons at Boat whose names were given as John Hyde and Miss Mary Taylor wished the Judge to bring a license to that place and marrv them Judge Carter wished to send his clerk but the party at the telephone would not consent to It When",
+          "lccn": "sn84020645",
+          "page": "8"
+        },
+        {
+          "id": "sn99062010-1914-10-29-ed-1-0601",
+          "title": "Image 2 of The citizen-Republican (Scotland, Bon Homme County, S.D.), October 29, 1914",
+          "date": "1914-10-29",
+          "url": "https://www.loc.gov/resource/sn99062010/1914-10-29/ed-1/?sp=2&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kangaroo_ver01:data:sn99062010:00415624906:1914102901:0601/full/pct:6.25/0/default.jpg#h=470&w=329",
+          "paper": "the citizen-republican (scotland, bon homme county, s.d.) 1???-19??",
+          "city": "scotland",
+          "state": "south dakota",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "d Is f frt tr Tv i ic P i f 11 fttvteiaS p THE CITIZEN REPUBLICAN A BLISS Editor and Proprietor eCOTLAND SOUTH DAKOTA The two cpdltkns sent north this tunmitr by the RutiaLan authorities to leek mincing HuhbUii exploring expe lltlonaviz the Hertha which le look Pf for the Sedov expedition and th fccllp which In nocking the BrusHllov uid Ruhsbjiot expeditionsare equip ej with aeropianeo the use of which ian been much talked of during the at two years but ha not yet been ictually attempted As previouBiy re tortcd in these columns aeroplanes are Ubo existed figure in tho expedi jkrna of Payer 1114 and Amundsen 1816Scientific American In order to reduoe the noise of street tars and particularly the fiat wheel tulsance It wa Huggnelcd at a rccent neetinjj of tki Tramways association Newcastle JEaglmid that street cars Da provided with tlra cf rubber It kiim argued thai the tvoar on tho rails ",
+          "lccn": "sn99062010",
+          "page": "2"
+        },
+        {
+          "id": "sn99021999-1916-03-02-ed-1-0712",
+          "title": "Image 1 of Omaha daily bee (Omaha [Neb.]), March 2, 1916",
+          "date": "1916-03-02",
+          "url": "https://www.loc.gov/resource/sn99021999/1916-03-02/ed-1/?sp=1&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_morton_ver01:data:sn99021999:00280778461:1916030201:0712/full/pct:6.25/0/default.jpg#h=449&w=337",
+          "paper": "omaha daily bee (omaha [neb.]) 187?-1922",
+          "city": "omaha",
+          "state": "nebraska",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "The Omaha Daily Bee j Call Tylor 1000 it j on want to Talk to The IIh 1 or to Anyone Connected With The Hoe VOL MA NO 221 OMAHA TUU11SDAY MOKNING MAHOH 101HFOIRTKKNT TAG IX Oa Trains M Wom wewe taaaa at se SINGLE TNT TWO CENTS THE WEA TITER Snow r VICE CONDITIONS IN MINNEAPOLIS CALLED TERRIBLE Committee Bepresenting Womens Organisations DeclaresRecent ReTelations Only Skim Surface GIRIS NOT SAFE ON STREETS Hotel and Apartment Homes Hit Hard in Report of the Inreitigatori ANOTHER INQUIRY IS BEGUN MINNEAPOLIS March 1 A co peratlve committee representing seven of the largest womens organi sations la Minneapolis In a statement today announce that after months of investigation It can say that recent startling revelations of rice condi tions in this city only skim the sur face of actual conditions That young girls are unsafe alone rn the streets at night that many hotels are being operated who",
+          "lccn": "sn99021999",
           "page": "1"
+        },
+        {
+          "id": "sn99062010-1914-12-31-ed-1-0681",
+          "title": "Image 2 of The citizen-Republican (Scotland, Bon Homme County, S.D.), December 31, 1914",
+          "date": "1914-12-31",
+          "url": "https://www.loc.gov/resource/sn99062010/1914-12-31/ed-1/?sp=2&q=mysterious+airship",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_kangaroo_ver01:data:sn99062010:00415624906:1914123101:0681/full/pct:6.25/0/default.jpg#h=458&w=331",
+          "paper": "the citizen-republican (scotland, bon homme county, s.d.) 1???-19??",
+          "city": "scotland",
+          "state": "south dakota",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "H t fc A 1 1 4 15 I I w it ffl CITIZEN REPUBLICAN P A BLISS SCOTLAND SOUTH DAKOTA The gem industry of the United States in 1913 was marked by a fairly large output of sapphire a real ad vance in the work of testing the Ar kansas diamond field and a greater activity in the Nevada opal field There was however a decrease in the pro duction of most of the other gems mined The total production was val ued at 319454 according to D la Bterrett of the United States geological survey The output of the sapphire In Montia was the largest ever reported to the survey and tho value is esti mated at 238G35 or over 43000 more than In 1912 The sapphire con sisted of blue and varicolored gems and culls for mechanical purposes Many new claims were located in the Nevada opal field the development of which along with those provlously opened resulted in a fairly large out put of beautiful gems Tho Imports of ",
+          "lccn": "sn99062010",
+          "page": "2"
         }
       ],
       "sourceUrl": "https://www.loc.gov/collections/chronicling-america/?c=12&sp=1&st=gallery&dl=page&searchType=advanced&qs=mysterious+airship&ops=PHRASE&start_date=1800-01-01&end_date=1930-12-31&fo=json&at=results%2Cpagination",
-      "sourceSha256": "591766274de13226b54f9caa6a58de4fbc1b3e2648a253350f4504d2892e14ea",
-      "sourceTransport": "CoolCode newspaper gateway",
-      "sourceCheckedAt": "2026-12-23T11:33:54.895000+00:00"
+      "sourceSha256": "0c1f677b6400d5256bfadb9872a3938b3f38014c657252e13f76edd347206b3a",
+      "sourceTransport": "Library of Congress",
+      "sourceCheckedAt": "2026-12-23T16:46:04.497057+00:00"
     },
     {
       "id": "machines",
@@ -222,8 +222,88 @@
       "operator": "PHRASE",
       "fromYear": 1800,
       "toYear": 1930,
-      "total": 1946,
+      "total": 3334,
       "records": [
+        {
+          "id": "sn84020645-1919-10-12-ed-1-0685",
+          "title": "Image 45 of The Montgomery advertiser (Montgomery, Ala.), October 12, 1919, (Magazine and Comic Section)",
+          "date": "1919-10-12",
+          "url": "https://www.loc.gov/resource/sn84020645/1919-10-12/ed-1/?sp=45&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_eaton_ver01:data:sn84020645:00517017772:1919101201:0685/full/pct:6.25/0/default.jpg#h=438&w=310",
+          "paper": "the montgomery advertiser (montgomery, ala.) 1885-1982",
+          "city": "montgomery",
+          "state": "alabama",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "J KEY TO THE ILLUSTRATIONS no 1 The Static Electric MotorA metal wire croaa with pointed ende i pivoted on an Insu tad upright Connect It to a etatlo machlna tig and you have perpetual motionperhapal Pig a A Hydroatatlc Marvel The atmoe pherle pressure of 15 pounda per square Inch on the water In bowl forcee It up through the revolv ing arms The water ahoota from the nozzles back Into the bowl Pig S The little balls In the hollow apokee of thla wheel by constantly changing their centre of gravity are aupposed to keep the wheel revolving SCIENTISTS are still wrestling with that age old problemperpetual motionrand seem to be no nearer its solution than when their efforts were first begun However fiitile have been all past attempts this problem seems to have lost none of its fascination for it is a well known fact that more time energy and money have been spent and wasted in searches for a ",
+          "lccn": "sn84020645",
+          "page": "45"
+        },
+        {
+          "id": "sn89067274-1891-01-29-ed-1-0441",
+          "title": "Image 2 of Mexico weekly ledger (Mexico, Mo.), January 29, 1891",
+          "date": "1891-01-29",
+          "url": "https://www.loc.gov/resource/sn89067274/1891-01-29/ed-1/?sp=2&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_garfield_ver01:data:sn89067274:00294556990:1891012901:0441/full/pct:6.25/0/default.jpg#h=493&w=374",
+          "paper": "mexico weekly ledger (mexico, mo.) 1855-1956",
+          "city": "mexico",
+          "state": "missouri",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "THE LEDGER koaim dowsed THURSDAY JAN 29 1891 Who was Senator Inalla The Force bill has more lives ihan a cat Pfeffer Gives tlie Noted Kan sas FireEater a Black Optic I he building boom this spring promises to be unprecedented Farm property in Audrain coun tv id in crtat demand and at ad vanced prices JIissouki ia in favor of the Worlds Fair but more opposed to the force bill Senator Clay has introduced a bill to permit county assessors to collect farm statistics Social Dispatch t the Ledger Topeka Kan Jan 27 In the House Pfefler Alliance received 9G votes Ingalls 23 C V Blair 5 In the Senate Ingalls 35 Pfefler 2 VILAS SUCCESSFUL Spial lispatch to the Ledger Madison Wis Jan 27 In the Wisconsin Senate Vilas 16 Spooner 14 In the House Vilas 6G Spooner 31 Who is Jones the inventor of perpetual motion That is the question now agitaticg verse Col Mollis the uni Cloture Explained To the Editor ",
+          "lccn": "sn89067274",
+          "page": "2"
+        },
+        {
+          "id": "sn89067274-1891-03-19-ed-1-0469",
+          "title": "Image 1 of Mexico weekly ledger (Mexico, Mo.), March 19, 1891",
+          "date": "1891-03-19",
+          "url": "https://www.loc.gov/resource/sn89067274/1891-03-19/ed-1/?sp=1&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_garfield_ver01:data:sn89067274:00294556990:1891031901:0469/full/pct:6.25/0/default.jpg#h=492&w=380",
+          "paper": "mexico weekly ledger (mexico, mo.) 1855-1956",
+          "city": "mexico",
+          "state": "missouri",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "i new Story til fllil Commence suuwj I will do a DONT MISS IT DIAMOND VERA CURA FOR Dyspepsia and all Stomach Troubles INDIGESTION Nausea Sour Stom ach Cfddlness Heartburn Constl ggrieable Taste Norvous tni Kv mail nn SST IT i vt nn In flumis Snt frSoaittxiptof 2Kent stamp aj CHU 0CELE CO BKiior Hi Stablemen and Stockmen CURES bjm Uralses Sprats Cell Strains JtiTSiBnSCracKd Heels Scratch EST DtsUmw Colic Whitlow Poll tii JJrtiStges Directions mtr each bottle iSD Tanbeneck crifd Good fUBstock in the Fair Asaocia 08 f hits the matter with Cleve fcd tad Palmer To Lee Meriwether Go home W reduce yoar head Look out for the fruit tree frauds Vfrom men yon know JaiFi L U organized aWheel V Mexico Wednesday night Eati Ton secured a seat of honor Ltbenew Hardin College chapel Bilp double the stock of the ieoFair Association It will on Cijviland at the bat rainier deck and Ingalls in the soup 1 Al",
+          "lccn": "sn89067274",
+          "page": "1"
+        },
+        {
+          "id": "sn83025308-1890-07-17-ed-1-0879",
+          "title": "Image 6 of The Helena independent (Helena, Mont.), July 17, 1890, (Morning)",
+          "date": "1890-07-17",
+          "url": "https://www.loc.gov/resource/sn83025308/1890-07-17/ed-1/?sp=6&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_nuthatch_ver01:data:sn83025308:00212477357:1890071701:0879/full/pct:6.25/0/default.jpg#h=451&w=325",
+          "paper": "the helena independent (helena, mont.) 1875-1943",
+          "city": "helena",
+          "state": "montana",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "GETS OF CRANIKS SMachine Lunatics and Per petual Motion Maniacs in Washington Row They Make Life a Burden to the Patent Office People 1Ih Would Infringe on the Prerogative of the CreatorSome of Their Devices WAsunorov July 16The last inventor of a flying machine was found dead in his bed ottoe day recently at a fourthrate hotel on Pennsylvania avenue He died of a broken heart All the little savings with which he came to Washington a few months ago had been spent in the construction of models that somehow would never quite work His notion was not that of the ordi nary experimenter in aeronautics whose ambition is to fly high On the contrary he considered that for all useful purposes it was simply desirable to elevate and con trol his apparatus at a height of not more than ten feet above the ground and thus to swim along over peoples heads at such a rate of speed as his propelling equipmen",
+          "lccn": "sn83025308",
+          "page": "6"
+        },
+        {
+          "id": "sn84036207-1910-05-25-ed-1-0597",
+          "title": "Image 8 of The Western news (Stevensville, Mont.), May 25, 1910",
+          "date": "1910-05-25",
+          "url": "https://www.loc.gov/resource/sn84036207/1910-05-25/ed-1/?sp=8&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_harrier_ver01:data:sn84036207:00295860194:1910052501:0597/full/pct:6.25/0/default.jpg#h=453&w=319",
+          "paper": "the western news (stevensville, mont.) 1890-1977",
+          "city": "hamilton",
+          "state": "montana",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "HORNED DORSET SHEEP This Breed Commande Very High Prices at All Times An expert sheepman says Dorset beep belong to the middle wools These are the mutton breeds sought after by butchers on account of cut ting so well on the block In size the Dorset rams when developed will weigh from 200 to 200 pounds some going a bit higher ewes from 150 to 1110 pounds The wool Is of good fair length and fiber of the crisp strong sort and at all times commands the highest price Both the ewes and rams hare horns the rams of course much heavier stronger and larger Whether on ac count of their horns the Dorset are less timid than other breeds 1 am not prepared to say Nevertheless It Is well established that no dog takes his first lessons In killing sheep from a Dorset flock though a sheep killing dog proficient in the art will sometimes become foolhardy enough to attack them Still In and about the burns an",
+          "lccn": "sn84036207",
+          "page": "8"
+        },
         {
           "id": "sn88084272-1910-03-14-ed-1-0088",
           "title": "Image 6 of El Paso herald (El Paso, Tex.), March 14, 1910",
@@ -241,20 +321,84 @@
           "page": "6"
         },
         {
-          "id": "sn83025060-1906-02-08-ed-1-0411",
-          "title": "Image 8 of The Muskogee cimeter (Muskogee, Indian Territory, Okla.), February 8, 1906",
-          "date": "1906-02-08",
-          "url": "https://www.loc.gov/resource/sn83025060/1906-02-08/ed-1/?sp=8&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_beaver_ver01:data:sn83025060:00237281457:1906020801:0411/full/pct:6.25/0/default.jpg#h=409&w=285",
-          "paper": "the muskogee cimeter (muskogee, indian territory, okla.) 1901-19??",
-          "city": "muskogee",
-          "state": "oklahoma",
+          "id": "sn83016025-1897-05-26-ed-1-0540",
+          "title": "Image 6 of The Portland daily press (Portland, Me.), May 26, 1897",
+          "date": "1897-05-26",
+          "url": "https://www.loc.gov/resource/sn83016025/1897-05-26/ed-1/?sp=6&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_isleboro_ver01:data:sn83016025:00414210661:1897052601:0540/full/pct:6.25/0/default.jpg#h=404&w=357",
+          "paper": "the portland daily press (portland, me.) 1862-1921",
+          "city": "portland",
+          "state": "maine",
           "language": [
             "english"
           ],
-          "ocrExcerpt": "SIIWg9WlBireUJBtMIW no JKMEAWBHH1 JRuMTTJSSlK i3JaS2ali4te W f p 1 t v w ft Hi M Patent for Perpetual Motion Perpetual motion almost for noth ing 1ms just been patented by a Chi cago man Carl August Sahlenberg received from Commissioner of Pat ents F L Allen laat week tho grant of his patent which bears tho date of Jan 2 190C and tho num ber 808G88 Tho particular schomo by which Sahlborg thinks ho can secure per potual motion is a wavo motor It consists as shown In tho accompany ing picture principally of a pier with a paddlo wheel at tho end It is the duty of the waves to beat against this paddle wheel and make it paddle In order to prevent tho waves from shirking that duty tho wily Inventor has fixed tho paddlo wheel on sliding supports so that It can bo raised or lowered to meet any whim of tho tide Tho pier can also bo turned In nny direction so that tho waves cannot successfully exe",
-          "lccn": "sn83025060",
-          "page": "8"
+          "ocrExcerpt": "3USCEILANEOUS Be Weil Be free from pain Cease to know sickness You can do this If you will keep Your entire system in perfect Order by seeing that the Vital organs are healthy Kickapoo Indian Sagvva Insures this by Promoting a healthy condition Of the Kidneys Liver Stomach and Blood It is The great alleviator of a Depleted system Purely Vegetable and absolutely Harmless All druggists I We Have tlie Finest Assort incut of High Grade S i PIANOS J 5 we have ever shown and j in ail the latest woods used for piano cases X We carry the highest grade the medlnm and t the low grade pianos X J Our prices from 200 TO 900 i X t EASY TERMS I oooooo t I Gressey Jones Allen t PIANO AND MUSIC HOUSE 566 Congress and 125 Free St J t BAXTER BLOCK 9 9 marSleodtf THE DAILY PRESS Can always be found at the periodia tores of E W Roberts 109 Congress street A B Merrill 247 WE Goold 406 N G Fessenden 626 W H Je",
+          "lccn": "sn83016025",
+          "page": "6"
+        },
+        {
+          "id": "sn83025308-1892-08-14-ed-1-0740",
+          "title": "Image 9 of The Helena independent (Helena, Mont.), August 14, 1892, (Morning)",
+          "date": "1892-08-14",
+          "url": "https://www.loc.gov/resource/sn83025308/1892-08-14/ed-1/?sp=9&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_jay_ver01:data:sn83025308:00212476651:1892081401:0740/full/pct:6.25/0/default.jpg#h=440&w=278",
+          "paper": "the helena independent (helena, mont.) 1875-1943",
+          "city": "helena",
+          "state": "montana",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "PART 2 HLNA NTAN UNDAY ORNIN AUGUST 1 1892 P V NT VOL XXXIIIUNO 14 HELENA IMNTANA SUNDAY hORNIN AVGUST 14 1892 PRIGS FIVY CBNTS ULLYANI VENUS E MILO he Bruiser Not in the Comparison of Figure for Artistlo Points evpral Artists Disous the Rela tive Points in Male and Fe male Forms Iohn L aercules and Two Venuese Used as Subjects for IllustratlonArtlsts Not Unaaimaone Written for Tae HEaLA INDsnPENDNT1 OES WOMAN DESERVE THE oredit she has had fur sech a long time of monopolizing the greater part of the beauty in the world Does the masculine or the feminine figure approach nearer the ideal type of beauty And among men and women as they are today in which sex is the finer type of beauty more frequently found In short which deserves to be called the beautiful sex These questions were laid before the leading figure artists of New Yorkartists who have spent years in the study and por trayal of ",
+          "lccn": "sn83025308",
+          "page": "9"
+        },
+        {
+          "id": "sn83030431-1918-10-05-ed-1-0066",
+          "title": "Image 4 of The sun (New York [N.Y.]), October 5, 1918",
+          "date": "1918-10-05",
+          "url": "https://www.loc.gov/resource/sn83030431/1918-10-05/ed-1/?sp=4&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:nn:batch_nn_pielou_ver01:data:sn83030431:00200294087:1918100501:0066/full/pct:6.25/0/default.jpg#h=410&w=336",
+          "paper": "the sun (new york [n.y.]) 1916-1920",
+          "city": "new york",
+          "state": "new york",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "i hi u Li im MJISTftlCT STILL LAGS IN TAKING BONDS Jeans Gain Here for Day Is 38065750 Making To foil 222212500 855182000 IN ALL U S Campaign Against Wealthy Bond Slackers Opens With Mobilization Meeting Mobilisation of American dolUn for the Fourth Liberty Loan of 8000000000 continued to bo distressingly slow yes terday subscriptions for the fifth day of the great financial drive being only 229000000 This brings the total for the first Ova days of the campaign up to 55182900 or only 14 V per cent of the tout to be raised by midnight Oc tober 19 The total raised GarlnE the first flvo days of the campaign Is only slightly more than half what should havo been nubscrlbed based on tho dally average needed to put the loan over Epidemics of Influenza and a dispo sition by many pefsons with surplus funds and little foresight to hold onto their dollars owing to the victories of the American Expe",
+          "lccn": "sn83030431",
+          "page": "4"
+        },
+        {
+          "id": "sn84020274-1901-07-21-ed-1-0373",
+          "title": "Image 41 of The St. Louis Republic (St. Louis, Mo.), July 21, 1901, (MAGAZINE SECTION)",
+          "date": "1901-07-21",
+          "url": "https://www.loc.gov/resource/sn84020274/1901-07-21/ed-1/?sp=41&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_james_ver01:data:sn84020274:00211109312:1901072101:0373/full/pct:6.25/0/default.jpg#h=455&w=334",
+          "paper": "the st. louis republic (st. louis, mo.) 1888-1919",
+          "city": "saint louis",
+          "state": "missouri",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "awawwpar7TBBeBi 7rfgrti uwj s4w ftssiM WSWgSSi f v v ja THE REPUBLIC SUNDAY JULY 21 1901 ft GASE DIAMOND GUT DIAMONDA LOVE STORY l eBBBiBssM I 1 OF 1 i CHAPTER L I ft ft 5 Ton dont look happy Mr Cameron T am utterly wretched Bhe answered Would it be considered Impertinent It I sjek yon why lira Cameron drew a pattern on the usty path with the toe of a smart walking toe before ah made reply Well she said slowly I believe Ive eld you a aecret or two before Tou have certainly told me one ho re atfed algnlficantly People eometlmea doubted whether Madge Cameroni exquisite complexion was entire ty natural There waa no suspicion of rouge B the color that flooded her face at II r Qarpendalee remark Thats the one thins In the world I Want you to forget she eaid Ife tha onlv thine in tha wnrM fhat rth remembering was his answer In that case the secret I was going to tll you now can have no Interes",
+          "lccn": "sn84020274",
+          "page": "41"
+        },
+        {
+          "id": "sn84038095-1910-03-09-ed-1-0687",
+          "title": "Image 4 of The Denison review (Denison, Iowa), March 9, 1910",
+          "date": "1910-03-09",
+          "url": "https://www.loc.gov/resource/sn84038095/1910-03-09/ed-1/?sp=4&q=perpetual+motion",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:iahi:batch_iahi_gallup_ver01:data:sn84038095:0041562296A:1910030901:0687/full/pct:3.125/0/default.jpg#h=274&w=196",
+          "paper": "the denison review (denison, iowa) 1867-current",
+          "city": "denison",
+          "state": "iowa",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "Ii pfe LOCAL HAPPENINGS FROM FAR AND NEAR WEEK END DOINGS OUR NEIGHBORS IN SURROUNDING COUNTIES CHARTER OAK BOY NAVAL CADET My baity Hogs Bri High Pikes at Ni le Sale The Goiag aid tang ofDet Peaple v W J Scriver transacted business at Boone on Thorsday Hiss White of West Side was in Denison Friday snopping Jacob Sims made a business trip to Council Bluffs last Friday B J Sibbert ws in Carrol last Thursday transacting business Miss Lawler of West Side was in Denison Friday calling on friendB Leslie Gulick was a guest at the C Liscomb home in Dunlap Sunday E Gulick was in Omaha on Thurs day where he transacted business Miss Alvina Romaine visited friends in Des Moines over Sunday Mrs uracher of Lisbon was a guest at the ft A Romans home last week Barry Dearduff was in Qunlap on Monday visiting his father who is quite sick Lenzon Moeller was up from Council Bluffs pn Sunday calling on frie",
+          "lccn": "sn84038095",
+          "page": "4"
         },
         {
           "id": "2018270201-1893-11-30-ed-1-0027",
@@ -271,156 +415,12 @@
           "ocrExcerpt": "i fw v m n a ii CHAPTKB XTHLCMttem4 My dispatches will be sent you at the old place and in the old cipher You do your part faithfully which I know you will at your life depend on It ana to Drove to yoa that I am your friend and wish you no ill I will de posit UUU0 to your credit in the High Ian 1 bank and mail the certificate to your address Or if you succeed in the plan you have for keeping Patter son in New York until after the wed ding you can return here and I will pay you the money in person You know you can trust me With that um you and she can go into some mining camp beyond the Rocky Moun tains and safe from discovery you can both spend the rest of your days in atoning f v your sins Groundwig could not conceal the emotion of bis feelings during the time Charles was giving him these in structions lie wasovercome with the intelligence so unexpectedly imparted to Him He was ready fo",
           "lccn": "2018270201",
           "page": "6"
-        },
-        {
-          "id": "sn84036012-1892-12-02-ed-1-0726",
-          "title": "Image 7 of The Anaconda standard (Anaconda, Mont.), December 2, 1892",
-          "date": "1892-12-02",
-          "url": "https://www.loc.gov/resource/sn84036012/1892-12-02/ed-1/?sp=7&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_elk_ver01:data:sn84036012:0029455032a:1892120201:0726/full/pct:6.25/0/default.jpg#h=388&w=280",
-          "paper": "the anaconda standard (anaconda, mont.) 1889-1970",
-          "city": "anaconda",
-          "state": "montana",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "THEANACONDA STANDARD FRIDAY MORNING DECEMBER a 1891 THEWORLDOF MINERAL Paragraphsof Interesting lining letsReported From ill Parts MINESOF THE NORTHWEST NovelScheme to Work the GravelOf Rlvor Bed Indians Willing to Aid In Findins Mineral Thereia rood feeling between the whitemen and Indian regarding tho locatingof mineral lands on the reservation TheIndian teem willing to show tho whiteprospectors where there are good mineralahowiug and come of them have gono sofar as to bring ill spoeiiiiens and watchthewhiteman pound them up ami panthe rock with expectation of seeing goodresults and show thoiu tho country fromw hence the oro came ThoLemhi Indians are an intelligentclass so far us they arc civilixed andseem to realise the value of mining although they arc not posted on the value ofgold quart i but not of copper There aresome good gold and copper mines on thoreservation and it will soon ",
-          "lccn": "sn84036012",
-          "page": "7"
-        },
-        {
-          "id": "sn85044812-1897-05-02-ed-1-0264",
-          "title": "Image 5 of Birmingham state herald (Birmingham, Ala.), May 2, 1897",
-          "date": "1897-05-02",
-          "url": "https://www.loc.gov/resource/sn85044812/1897-05-02/ed-1/?sp=5&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_brown_ver01:data:sn85044812:00340583309:1897050201:0264/full/pct:6.25/0/default.jpg#h=416&w=291",
-          "paper": "birmingham state herald (birmingham, ala.) 1895-1897",
-          "city": "birmingham",
-          "state": "alabama",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "PERPETUAL MOTION Mysterious Force Operating in Birming hamTremendous Power and Nominal Expense Perpetual motion the impossible And Birminghamirrepressible Birmingham harnesses the secret force to her chariot wheels Millions of dol lars have been offered by all the prin cipal nations of the earth Including our own government and England for a practical machine which propelled by the power of gravitation or some kindred force would continue in perpetual motion and thousands of bright minds have been wrecked and untold fortunes squan dered in fruitless efforts at the solution which the average person dismisses from his mind finally as impossible And yet the everlasting coming and going of the almighty cash of the great department stores is charged with a mighty force for producing low prices which very much resembles perpetual motion and the handling of every class of goods under one great ",
-          "lccn": "sn85044812",
-          "page": "5"
-        },
-        {
-          "id": "sn00065154-1890-10-17-ed-1-1185",
-          "title": "Image 6 of The herald-advance (Milbank, S.D.), October 17, 1890",
-          "date": "1890-10-17",
-          "url": "https://www.loc.gov/resource/sn00065154/1890-10-17/ed-1/?sp=6&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_cayman_ver01:data:sn00065154:00279523374:1890101701:1185/full/pct:6.25/0/default.jpg#h=508&w=332",
-          "paper": "the herald-advance (milbank, s.d.) 1890-1922",
-          "city": "milbank",
-          "state": "south dakota",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "P1 if A WIFE OF TH Li PLUIOD Oh woud I could live where theres nothing to do Nothiug like working the whole year through No cooking to manage n dishes i u waah No children to see to and at that bosh No sweeping no dusting no making bods Nomcudfn of garments all worn into Rtireds No darning old slock ingH no knitting of rew Such work Is just horrid the catalogue through I would banish all washing and Ironing days Their RUdsrceklng air and their steamchill ing haze With scrubbing and churning and baking of bread Id have nothing to do1 would rather be dead It cant IHJ my duty Im sure it is not Cuit iitmcni to fuel with 0 hateful a let With faco that is comely and hands tuii arc White To shine in societythat is my right Instead of this drudjfing my time should bo free Just to dross and go out to bo seen and to see To play the piano lato novels to road All that is tin life for a lady to lead ",
-          "lccn": "sn00065154",
-          "page": "6"
-        },
-        {
-          "id": "sn87065167-1910-04-07-ed-1-0226",
-          "title": "Image 3 of The Hattiesburg news (Hattiesburg, Miss.), April 7, 1910",
-          "date": "1910-04-07",
-          "url": "https://www.loc.gov/resource/sn87065167/1910-04-07/ed-1/?sp=3&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_gabardine_ver01:data:sn87065167:00199916841:1910040701:0226/full/pct:6.25/0/default.jpg#h=363&w=305",
-          "paper": "the hattiesburg news (hattiesburg, miss.) 1908-1917",
-          "city": "hattiesburg",
-          "state": "mississippi",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "n Statement of Condition the Hattiesburg Trust Banking Co n Made to the Stockholders at their Annual meeting April 4th 1910 Together with a cooperative statement made to Stockholders at their meeting April 6th 1909 ASSETS April 4 1910 24805809 512160 3267826 6265598 April 6 1909 Loans and discounts Overdrafts_ Stocks and bonds 20988572 352858 2707326 Real estate banking house furniture and fixtures 6064785 Ati ances on lumber 5678149 5248781 3283258 Cash and sight exchange_ 3990475 I 10926930 7273733 37387274 45778323 LIABILITIES 15000000 2267540 17894318 2225416 15000000 2121586 25963508 2693229 Capital stock_ Undivided profits less expenses and taxes Deposits__ __ Bill payable and rediscounts_ 37387274 45778323 7500 Dividend Paid January 1 1910 Dividend Declared and Payable April 151910 3000 RANGE FIRES DO NOT EXTERMINATE TICK in in National Forest Burning Over of Lands Not Considered ",
-          "lccn": "sn87065167",
-          "page": "3"
-        },
-        {
-          "id": "sn84022374-1910-04-27-ed-1-0555",
-          "title": "Image 8 of Ellsworth American (Ellsworth, Me.), April 27, 1910",
-          "date": "1910-04-27",
-          "url": "https://www.loc.gov/resource/sn84022374/1910-04-27/ed-1/?sp=8&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_bangor_ver02:data:sn84022374:00332895436:1910042701:0555/full/pct:6.25/0/default.jpg#h=365&w=247",
-          "paper": "ellsworth american (ellsworth, me.) 1855-current",
-          "city": "ellsworth",
-          "state": "maine",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "The Line of March A St Pitricks Day Story By CLARISSA MACKIE Copyright 1310 by American Press Association Matthew Golden rearranged the newspapers and periodicals on his counter Into their customary order March Issues of the Lndies Own Pe riodical confronted him There on the cover encircled by a wreath of sham rocks was Margaret Devlins beauti ful Irish facebineblack mist of hair j forgetmenot eyes fringed thickly with black lashes saucy nose and smiling red lips The name of the artist was fantas tically blurred into the background yet it was clear enough for Matthews j Jealous eyes to decipher Conners His hands clinched savagely He knew Conners by sightbig hulking red headed artist from the top floor of the studio building around the corner ne had walked past twice with Margaret Devlin Once there had been a little thin faced girl with themsome new friend of Margarets whom Matthew did no",
-          "lccn": "sn84022374",
-          "page": "8"
-        },
-        {
-          "id": "sn84036012-1892-10-22-ed-1-0371",
-          "title": "Image 6 of The Anaconda standard (Anaconda, Mont.), October 22, 1892",
-          "date": "1892-10-22",
-          "url": "https://www.loc.gov/resource/sn84036012/1892-10-22/ed-1/?sp=6&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_elk_ver01:data:sn84036012:0029455032a:1892102201:0371/full/pct:6.25/0/default.jpg#h=395&w=288",
-          "paper": "the anaconda standard (anaconda, mont.) 1889-1970",
-          "city": "anaconda",
-          "state": "montana",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "THE ANACONDA STANDARD SATURDAY MORNING OCTOBER m ISP OPALSFOUND IN IDAHO lateYaloable Discovery Rear the GreatDe Lamar Mines PLENTYOF PRliCIOUS GEMS ExpertsPronounco tha Stones ofSuperior Quality Equaling theBest Oriental ProductionOther Notes fpeclnlCorrespondence of the standard IK Lamm lilaho Oct Jl Oaylieecounty lia lune borne the imputation tfcontaining Nh create MiMSSjl li iiiof any county in lililio Tliil reputationhasirroun iiiatcriullystattag ilii licniitiful OctoOer niontli by tlieovrries uncidevelopment winch have lieen mailcThe latest licovery is a mine of resplendent lire opuU tMrfhl si un li fromSnake river ill the nortliM csleru iinter ofthe county arc extensive IhmIs of lava inWhich are layer of tufa depoMtt of hoispring which at one time iiiiixt haveflowed over a considerable area In thmtufa and an overly ing coria or culciioiisstratum it ha Imcii ilKcovcrcil hal opalexi",
-          "lccn": "sn84036012",
-          "page": "6"
-        },
-        {
-          "id": "sn86076999-1877-10-25-ed-1-0569",
-          "title": "Image 3 of Morning appeal (Carson City, Nev.), October 25, 1877",
-          "date": "1877-10-25",
-          "url": "https://www.loc.gov/resource/sn86076999/1877-10-25/ed-1/?sp=3&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:nvln:batch_nvln_dayton_ver01:data:sn86076999:00415627312:1877102501:0569/full/pct:6.25/0/default.jpg#h=444&w=299",
-          "paper": "morning appeal (carson city, nev.) 1877-1906",
-          "city": "carson city",
-          "state": "nevada",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "MORNING APPEAL MARTIAL LAW IN CHINATOWN THIRSDAT OCTOBER 25 1877 NOTES AND QUERIES Some feeble attempts to perpetuate this conceit of Ns and Qs at the hands of an amuiiiensis seem to promise so much confu sioii and botheration that we gladly accept the opportunity to eke out this column with the following letter foreign as its subjects are from the trend of what is customarily dealt with here The truth becomes more and more evident that lazy folk always take the hardest way of doing things that is to say lazy folk and blind men By way of illus trating the danger into which these cogita tions would fall were this Notary to go it blind we quote as follows the well known lines of John G Saxe It was six men of Indostan To learning much inclined Who went to see the Elephant Though all of them were blind That each by observation Might satisfy his miud The First approached the Elephant And happ",
-          "lccn": "sn86076999",
-          "page": "3"
-        },
-        {
-          "id": "sn86090528-1912-04-02-ed-1-0912",
-          "title": "Image 3 of The Chickasha daily express (Chickasha, Indian Territory [Okla.]), April 2, 1912",
-          "date": "1912-04-02",
-          "url": "https://www.loc.gov/resource/sn86090528/1912-04-02/ed-1/?sp=3&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_gruyere_ver01:data:sn86090528:00295864266:1912040201:0912/full/pct:6.25/0/default.jpg#h=426&w=309",
-          "paper": "the chickasha daily express (chickasha, indian territory [okla.]) 1899-current",
-          "city": "chickasha",
-          "state": "oklahoma",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "CHIC A S H A DAILY EXPRESS C H I C K A S H A OK A H C M A 1 t Til Oklahoma National Banli OHu iil Statement Condensed to tht Comptroller of the Currency F B fl U A tl Y 0 10 12 RESOURCES Loans and discounts Overdrafts U S Bonds Premium on U S Bonds Redemption Fund Furniture and Fixtures Bills of Exchange Warrants Cash and sight exchange 2N07GG9G 8ajw 2500000 28125 125000 500000 415072 iafiCll 21750511 128732893 Total LIABILITIES Capital stock paid in Surplus Undivided profits net Circulation Deposits Total 00799352 10000000 250000 413088 2500000 47Qr204 G0799352 IV above Statement is correct J 1 WHATLFY Cashier I SEE1 FIELD and GARDEN SEED Home grown Seed Corn rawed in Caddo County last year 1911 J A BILLON CHICKASHA PHONE COO im 325 Kansas Ave B P Smith President VV VV Home VicePres Wm Inman VicePres Ed F Johns Cashier The Citizens National Bank CHICKASHA OKLA Capital 75000 Surplus and ",
-          "lccn": "sn86090528",
-          "page": "3"
-        },
-        {
-          "id": "sn96090217-1914-06-26-ed-1-0198",
-          "title": "Image 7 of The Mellette County pioneer (Wood, Mellette County, S.D.), June 26, 1914",
-          "date": "1914-06-26",
-          "url": "https://www.loc.gov/resource/sn96090217/1914-06-26/ed-1/?sp=7&q=perpetual+motion",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:sdhi:batch_sdhi_banana_ver02:data:sn96090217:00279522898:1914062601:0198/full/pct:3.125/0/default.jpg#h=326&w=225",
-          "paper": "the mellette county pioneer (wood, mellette county, s.d.) 19??-1971",
-          "city": "white river",
-          "state": "south dakota",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "ill BE YOUR DOG AND FOLLOW YOU WHEREVER YOU GOIUrILL When John Haynes escaped from the penitentiary at Nokomis Falls by aid of the marvelous gyroscope which he had Invented and set to work to bring retribution upon those who had falsely imprisoned him in order to ob tain his western lands he planned that the punishment should in each case as far as possible be commen surate with the crime The news of his return the swiftness with which his blows fell paralyzed and dismayed the gang of swindlers who had de frauded him They fled in haste to all parts of the country to Europe even and one by one they encoun tered their victims inexorable ven geance To the smaller frythe crooked lawyers clerks land agents all who had been constrained to play sec ondary parts in the conspiracy Haynes felt contemptuously indiffer ent It was by accident than by Intention that he came upon Riggs In Newark New Je",
-          "lccn": "sn96090217",
-          "page": "7"
         }
       ],
       "sourceUrl": "https://www.loc.gov/collections/chronicling-america/?c=12&sp=1&st=gallery&dl=page&searchType=advanced&qs=perpetual+motion&ops=PHRASE&start_date=1800-01-01&end_date=1930-12-31&fo=json&at=results%2Cpagination",
-      "sourceSha256": "1fe0a18c54d3b12076b16c2df59f5816704efec06f80e1b67af667e85ecef2a0",
+      "sourceSha256": "4c651a3c53140dfb39e1513a468013f15356e0e97675670a8471e48740d65c18",
       "sourceTransport": "CoolCode newspaper gateway",
-      "sourceCheckedAt": "2026-12-23T11:34:34.173000+00:00"
+      "sourceCheckedAt": "2026-12-23T16:46:51.816000+00:00"
     },
     {
       "id": "signals",
@@ -430,8 +430,40 @@
       "operator": "PHRASE",
       "fromYear": 1800,
       "toYear": 1930,
-      "total": 5639,
+      "total": 8813,
       "records": [
+        {
+          "id": "sn83025316-1910-01-30-ed-1-1136",
+          "title": "Image 15 of The Daily Missoulian (Missoula, Mont.), January 30, 1910, (Morning)",
+          "date": "1910-01-30",
+          "url": "https://www.loc.gov/resource/sn83025316/1910-01-30/ed-1/?sp=15&q=wireless+telegraph",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_flyingsquirrel_ver02:data:sn83025316:00294554634:1910013001:1136/full/pct:6.25/0/default.jpg#h=423&w=331",
+          "paper": "the daily missoulian (missoula, mont.) 1904-1961",
+          "city": "missoula",
+          "state": "montana",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "11 wryD 0 ýI i San Francisco Receives the Marathon FROM LEFT TO RIGHT DORANDO HENRY ST YVES JOHN J HAYES San Francisco Jan 29January will see the moat important Marathon rac ing in the history of the west when Dorando who is now in San Francisco meets Johnny Hayes in a special dual race Excellent inducements to make the trip were received by Durando end It Is rumOred he may meet Henry St Yves in Portland or Seattle in case of a victory over Hayes Hayes since his slump last year has been working faithfully It is claimed by those who have watched him at work that he is in as good condition as when he won the Olympian Marathon race and a great battle is looked for Champions of Two Colors JOHNSON AND JEFFRIES FROM THEIR LATEST PHOTOGRAPHS By Oscar H Morris When a man has been in the boxing game for 30 years and has turned out champions he is in a position to know something about the men and ",
+          "lccn": "sn83025316",
+          "page": "15"
+        },
+        {
+          "id": "sn87065167-1909-09-01-ed-1-0020",
+          "title": "Image 8 of The Hattiesburg news (Hattiesburg, Miss.), September 1, 1909",
+          "date": "1909-09-01",
+          "url": "https://www.loc.gov/resource/sn87065167/1909-09-01/ed-1/?sp=8&q=wireless+telegraph",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_gabardine_ver01:data:sn87065167:0019991683A:1909090101:0020/full/pct:6.25/0/default.jpg#h=380&w=300",
+          "paper": "the hattiesburg news (hattiesburg, miss.) 1908-1917",
+          "city": "hattiesburg",
+          "state": "mississippi",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "ft Suppose Kf YOU I 3 T I il yy f m L lj Mm I 9 4tt m 7 r PM i vt v M W24C rM Are you protected against sickness business mistakes being otu of employment The way to be absolutely sure is to save money Save all you can SAVE IT NOW Wb le fortune is smiling on you come and open that savings account today We wil pay you 4 per cent interest on the money you put in our bank and compound the interest every siv months Hattiesburg Trust Banking Company CAPITAL 15000000 H A CAMP Pres JOE SHELBY Vice Pro VO HAMPER 2a ViceVre 1 R L BEVNETT Active ViccPrc 5 LOVE Cahkr J I J y THE NEW YORK STUDIO MAN will come to your home and do any kind of photograph work you wish done Cum berland Phone 741 C A Careful Drugj Buyers Read This It tells a clear story to any in tdligent man We save hundreds of dollars yearly in rent by being a lew steps from a comer Still our store is in rents a prominent location as w",
+          "lccn": "sn87065167",
+          "page": "8"
+        },
         {
           "id": "sn87065501-1906-08-18-ed-1-1127",
           "title": "Image 2 of Water Valley progress (Water Valley, Miss.), August 18, 1906",
@@ -446,6 +478,22 @@
           ],
           "ocrExcerpt": "THE ACCESSORIES OF THE WELLMAN POLAR EXPEDITION Some of the Wonders of Science That Are to Be Used in the Attempt to Reach the Pole What may be called the accessories of the equipment of the Wellman iolar expedition are by no means least in point of interest in the novel undertaking to reach the north pole In an airship The way in which the explorer has utilized the latest sci entific discoveries and inventions in his coming battle with the elements of the north form one of the most Interesting chapters in the story of preparation With the exception of the airship itself the wireless tele graph and the motor sledge or as Mr Wellman calls it the mechanical dog stand out as of peculiar interest Should Mr Wellman and bis com panions be successful in reaching the pole the wireless telegraph instrument Is expected to inform the world of the act of placing the American flag on that important p",
           "lccn": "sn87065501",
+          "page": "2"
+        },
+        {
+          "id": "sn87065195-1906-08-03-ed-1-1127",
+          "title": "Image 2 of Times-promoter (Hernando, DeSoto County, Miss.), August 3, 1906",
+          "date": "1906-08-03",
+          "url": "https://www.loc.gov/resource/sn87065195/1906-08-03/ed-1/?sp=2&q=wireless+telegraph",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:msar:batch_msar_eyelet_ver02:data:sn87065195:00199917201:1906080301:1127/full/pct:6.25/0/default.jpg#h=463&w=285",
+          "paper": "times-promoter (hernando, desoto county, miss.) 1898-1970",
+          "city": "hernando",
+          "state": "mississippi",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "THE ACCESSORIES OF THE WELLMAN POLAR EXPEDITION Some of the Wonders of Science That Are to Be Used in the Attempt to Reach the Pole What may be called the accessories of the equipment of the Wellman polar expedition are by no means least in point of interest in the novel undertaking to reach the north pole in an airship The way in which the explorer has utilized the latest sci entific discoveries and inventions in his coming battle with the elements of the north form one of the most interesting chapters in the story of preparation With the exception of the airship Itself the wireless tele graph and the motor sledge or as Mr Wellman calls it the mechanical dog stand out as of peculiar interest Should Mr Wellman and bis com panions be successful in reaching the pole the wireless telegraph instrument is expected to inform the world of the act of placing the American flag that important poin",
+          "lccn": "sn87065195",
           "page": "2"
         },
         {
@@ -497,6 +545,54 @@
           "page": "7"
         },
         {
+          "id": "sn88064176-1906-09-15-ed-1-0398",
+          "title": "Image 6 of The Colfax chronicle (Colfax, Grant Parish, La.), September 15, 1906",
+          "date": "1906-09-15",
+          "url": "https://www.loc.gov/resource/sn88064176/1906-09-15/ed-1/?sp=6&q=wireless+telegraph",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_magneto_ver01:data:sn88064176:00280761904:1906091501:0398/full/pct:6.25/0/default.jpg#h=491&w=357",
+          "paper": "the colfax chronicle (colfax, grant parish, la.) 1877-1981",
+          "city": "colfax",
+          "state": "louisiana",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "The Chronicle The arial ef hr rlJhn Noer A writer in the Critic has discovered why the author of that oldtime fa vorite of the school readers The Burial of Sir John Moore never suc ceeded in writing any other poem which was considered worth printing It appears that The Burial of Sir John Moore is nothing but a transla tion from the French of a poem by LallyTollendal an officer of the French army who wrote the poem after the death of a fellow soldier Hers are two stanzas from the French poem Ni Is son de tambour ni la marche funebre Ni Is feu des soidats ne marqua son depart Mal du brave a la hate a travers lee tenebres Mornes nous portanles le ca davre au rempart De apinult cetait lheure et solitaire et sombre La lune a peine offrait un debile rayon La lanterne luisalt peniblement dans rombre Quand de sla balonnette on creusa le gason The opening stanzas of The Burial of Sir John Moore a",
+          "lccn": "sn88064176",
+          "page": "6"
+        },
+        {
+          "id": "sn86075089-1912-01-11-ed-1-0435",
+          "title": "Image 5 of The Whitefish pilot (Whitefish, Mont.), January 11, 1912",
+          "date": "1912-01-11",
+          "url": "https://www.loc.gov/resource/sn86075089/1912-01-11/ed-1/?sp=5&q=wireless+telegraph",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_fox_ver01:data:sn86075089:00295860984:1912011101:0435/full/pct:6.25/0/default.jpg#h=448&w=320",
+          "paper": "the whitefish pilot (whitefish, mont.) 1904-current",
+          "city": "whitefish",
+          "state": "montana",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "It Ult Bf HIO EFFECT M H At 1201 oclock next Sunday morning the Great Northern will put into effect a new timetable which will effect No 27 the fast mailthe uoBtand will change the time on No 44 one hour later Thla change will lengthen out the time on 27 considerably between her and the coast On account of the danger of broken rails In cold weath er and the difficulty of getting thru the snow bound prairies it has been thought best by the officials yo lengthen out thetime a little After next Sunday it will arrive here at 146 p m Instead of 1116 a m The time of No 4 Is to be short ened up and Assistant Superintend ent Carswell went to Spokane the fore part of the week to help ar range the new schedule over the di vision It is possible that the time of No 4 will also be changed next 8unday If it is it will arrive here around 6 oclock in the morning The train and engine crews on the oast en",
+          "lccn": "sn86075089",
+          "page": "5"
+        },
+        {
+          "id": "sn87090131-1914-12-25-ed-1-0455",
+          "title": "Image 1 of Tensas gazette (St. Joseph, La.), December 25, 1914",
+          "date": "1914-12-25",
+          "url": "https://www.loc.gov/resource/sn87090131/1914-12-25/ed-1/?sp=1&q=wireless+telegraph",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_roulette_ver01:data:sn87090131:00200299772:1914122501:0455/full/pct:6.25/0/default.jpg#h=504&w=354",
+          "paper": "tensas gazette (st. joseph, la.) 1886-current",
+          "city": "saint joseph",
+          "state": "louisiana",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "STHE TENSAS GAZETTE rMa p lCpn y ltd Official Pp e r o th Pioi T i Sel Berd n F uis Lem Dirid rEW ERIESOL XXV ST JOSEPH LOUISIAA FRIDAY DECEMBER 25 1914lM 1 W w 7 77 7 4 1 B 4Q3IR tZeavz XI p HE war correspondents of 1898 wrote columns of matter about the heroes of Santiago who climbed on the embankments in front of the fighting men and wigwagged sig nals to the fleet on the other side of the enemy Wigwag went the flags by day S spelling out orders and informa otin and wigwag went the lanterns by night spelling out more Informa tion and orders In fact wigwag giag was about the only method of tassI5 with the friends on the other side atl1 asear g pfiesms have been used from time Im sad they also were used at Santiago v a dferesnt condition exists As the Ger l veIs sweeping down on Paris the operator Iswer whispered through the very air the WIar breathing to convey information to or Petrog",
+          "lccn": "sn87090131",
+          "page": "1"
+        },
+        {
           "id": "sn87065632-1906-03-30-ed-1-0167",
           "title": "Image 2 of The Tupelo journal (Tupelo, Miss.), March 30, 1906",
           "date": "1906-03-30",
@@ -527,108 +623,12 @@
           "ocrExcerpt": "ONE KILLED And Two Wounded One Fatally in an ELECTION EIGHT A Memphis Tenn Saloonkeeper is Riddled With Buckshot By a Judge of Elections Memphis TennJ G Welling ton a saloonkeeper was killed W J Cooke a judge of elections is fa i ttaliy wounded and a third man less iseriously injured in a tight at a polling I place a few minutes after the closing of the pollsfor the election of county officers Thursday 15 E Conn the third man wounded Vas another judge of elections He v is not seriously hurt The trouble arose over the county lection which was held Thursday Wellington insisted on being present t the count of the ballots and in an argument Wellington is said to have drawn a revolver and began shooting According to the story told to the po lice Conn rushed out of the polling place secured a shotgun and began tiring The first shot fairly riddled Wellington with buckshot Wellington kept on fir",
           "lccn": "sn83032040",
           "page": "3"
-        },
-        {
-          "id": "sn88064402-1906-08-03-ed-1-0256",
-          "title": "Image 7 of The Rice belt journal (Welsh, Calcasieu Parish, La.), August 3, 1906",
-          "date": "1906-08-03",
-          "url": "https://www.loc.gov/resource/sn88064402/1906-08-03/ed-1/?sp=7&q=wireless+telegraph",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_dust_ver01:data:sn88064402:00280762064:1906080301:0256/full/pct:3.125/0/default.jpg#h=261&w=163",
-          "paper": "the rice belt journal (welsh, calcasieu parish, la.) 1900-19??",
-          "city": "welsh",
-          "state": "louisiana",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "r TE ACCESSORIES OF THE WELLMAN POLAR EXPEDITION Some of the Wonders of Science That Are to Be Used in the Attempt to Reach the Pole What may be calHdd the a esories of the equipment cr the V ellman polar expedition are by no means least in point if interest n the novel undertaking to reach tie north pole in an airship The wt in which the explorer has utilized ile latest sci entific discoveries a i ertions in his coming battle vit he elements Op the north form one of the most interesting chapters in the story of preparation With the exception of the airship itself the wireless tele graph and the motor sledge or as Mr Wellman calls it the mechanical dog stand out as of peculiar interest Should Mr Wellman and his com panions be successful in reaching the pole the wireless telegraph instrument is expected to inform the world of the act of placing the American flag on that important point of",
-          "lccn": "sn88064402",
-          "page": "7"
-        },
-        {
-          "id": "sn84020274-1903-11-15-ed-1-0337",
-          "title": "Image 34 of The St. Louis Republic (St. Louis, Mo.), November 15, 1903, (PART III)",
-          "date": "1903-11-15",
-          "url": "https://www.loc.gov/resource/sn84020274/1903-11-15/ed-1/?sp=34&q=wireless+telegraph",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_ingalls_ver01:data:sn84020274:00294559668:1903111501:0337/full/pct:6.25/0/default.jpg#h=436&w=308",
-          "paper": "the st. louis republic (st. louis, mo.) 1888-1919",
-          "city": "saint louis",
-          "state": "missouri",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "HBH3R5GisScsaiiK5iEJWMW wpawpig i u wnLummiiiii5ai utjnHi jju fjjmuMjBiwii ptel t 3 THE REPUBLIC SUNDAY NOVEMBER 15 1903 Iff I ELEGRAP f 6 IF IS OIF lSflEHXOa en BjH W V HIV i re ili is r If I t1 KSk If la st l I IP I r 5 lit f Ci ik PJi i V sSlS h r ir v72 i 5A J THE SAFEST and Promises io Be THE MO The Marconi System has the very great advantage of primary and ample patents the same as the Bell Telephone 3 The consulting engineers of the Company are llflll Bill 1191 III 11111 The Company is managed and supported by leading business men and bankers whose aim is to take advantage of the great opportunities afforded for the successful introduction and operation of this the most important and useful discovery of all time Telegrams are arcopted at the otliees of the Marconi v Company and nNo at any ofllceor the POSTAL TELEGKAPII AND CA 111 V COMPVXIKS for transmission via tlie Companys Shor",
-          "lccn": "sn84020274",
-          "page": "34"
-        },
-        {
-          "id": "sn85038485-1906-03-22-ed-1-1004",
-          "title": "Image 9 of The Birmingham age-herald (Birmingham, Ala.), March 22, 1906",
-          "date": "1906-03-22",
-          "url": "https://www.loc.gov/resource/sn85038485/1906-03-22/ed-1/?sp=9&q=wireless+telegraph",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_evans_ver01:data:sn85038485:00340583401:1906032201:1004/full/pct:6.25/0/default.jpg#h=436&w=315",
-          "paper": "the birmingham age-herald (birmingham, ala.) 1902-1950",
-          "city": "birmingham",
-          "state": "alabama",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "Only Two More Days In Which Buy Marconi Stock TIIV E TO ACT k SPECIAL NOTICE The following telegram received yesterday from New York explains itself W A RYAN Hotel Hillman Birmingham Ala Chief Justice Fuller of the United States Supreme Court has issued a permanent injunction against the De Forest Wireless Telegraph Co enjoining and restraining that company from the further use of apparatus declared to be an infringe ment by Judge Townsends decision in the uit of the Marconi Company against De Forest last June An order for arrest has been issued against Abraham White President of the De Forest Co by Circuit Judge Lecomb and the U S Marshal has i been ordered to attach his person We had only sooo shares altogether to sell in Birmingham Over iooo have already been taken We close our series of demonstrations here tomorrow night Our office will be open from 10 a m to io p m Room 9 Hotel Hill",
-          "lccn": "sn85038485",
-          "page": "9"
-        },
-        {
-          "id": "sn84020645-1906-04-20-ed-1-0277",
-          "title": "Image 13 of The Montgomery advertiser (Montgomery, Ala.), April 20, 1906",
-          "date": "1906-04-20",
-          "url": "https://www.loc.gov/resource/sn84020645/1906-04-20/ed-1/?sp=13&q=wireless+telegraph",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_ingram_ver01:data:sn84020645:00513684083:1906042001:0277/full/pct:6.25/0/default.jpg#h=433&w=311",
-          "paper": "the montgomery advertiser (montgomery, ala.) 1885-1982",
-          "city": "montgomery",
-          "state": "alabama",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "m MARCONI SYSTEM TECHNICAL BOARDG HW TkMUM A Mina M I DIRECTORSThe following named gentlemen are aeeoelated with Mr Mar oornl In the development of the Mar coni system In the capacity of company j directors Col Sir Charles Evan Smlth K C B C S I Hon John W Grigs exAttorney General U 8 A Col r C Henshaw Montreal F Q James Fitzgerald Bannatyne London Eugene l lawii of Eaton Jb Ljwis Mew York J K GrcOnsthelds K C Montreal H H McClure of McClures Magazine Andrew A Allen Allen Line Steamships Major Samuel flood Page London William Woodcock Goodbody London Joseph de Voider Brussels Maurice Travailleur Brussels Charles Bglser Brussels H G Davis John D Oppe Isldor Loewe Berlin George lfaegelmaeckers Paris A L Ochs Le opold Renouard ParisCharles Roux Marseilles H 8 Saunders Colonel Thys Brussels E de St Paul de Slncay Pa ris E M Pinto Lisbon Colonel Stir r Henry M Hosier H Cuthbcrt Halt Commercia",
-          "lccn": "sn84020645",
-          "page": "13"
-        },
-        {
-          "id": "sn85038485-1906-03-19-ed-1-0971",
-          "title": "Image 6 of The Birmingham age-herald (Birmingham, Ala.), March 19, 1906",
-          "date": "1906-03-19",
-          "url": "https://www.loc.gov/resource/sn85038485/1906-03-19/ed-1/?sp=6&q=wireless+telegraph",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_evans_ver01:data:sn85038485:00340583401:1906031901:0971/full/pct:6.25/0/default.jpg#h=436&w=313",
-          "paper": "the birmingham age-herald (birmingham, ala.) 1902-1950",
-          "city": "birmingham",
-          "state": "alabama",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "THE MARCONI SYSTEM TECHNICAL BOARDG Marconi Thomas A Edison M I Pupin DIRECTORSThe following named gentlemen are associated with Mr Marconi in the development of the Marconi system in the capacity of company directors Col Sir Charles EvanSmith K C B C S I Hon John W Griggs exattorneygeneral XJ S A Col F C Henshaw Mon treal P Q James Fitzgerald Bannn tyne London Eugene H Lewis of Eaton Lewis New York J N Greenshlelds K C Montreal H H McClure of McClures Magazine An drew A Allen Allen Line Steamships Major Samuel Flood Page London William Woodcock Goodbody London Joseph de Voider Brussels Maurice Travailleur Brussels Charles Balser Brussels H G Davis John D Oppe i Isidor Loewe Berlin George Naegel maeckers Paris A L Ochs Leo pold Renouard Paris Charles Roux Marseilles H S Saunders Colonel I Ttys Brussels E de St Paul de Sin 1 cay Paris E M Pinto Lisbon Col onel Sir Henry M Hosier H Cutli J",
-          "lccn": "sn85038485",
-          "page": "6"
-        },
-        {
-          "id": "sn84020657-1914-02-20-ed-1-0176",
-          "title": "Image 1 of The Alaska daily empire (Juneau, Alaska), February 20, 1914",
-          "date": "1914-02-20",
-          "url": "https://www.loc.gov/resource/sn84020657/1914-02-20/ed-1/?sp=1&q=wireless+telegraph",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_albatross_ver01:data:sn84020657:0027955064A:1914022001:0176/full/pct:3.125/0/default.jpg#h=258&w=188",
-          "paper": "the alaska daily empire (juneau, alaska) 1912-1926",
-          "city": "juneau",
-          "state": "alaska",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "THE ALASKA DAILY EMPIRE VOL III NO 388 JUNEAU ALASKA FRIDAY FEB 20 1914 PRICE TEN CENTS Commercial Club Asks For Exhibit Money The Juneau Commercial Club at last nights session decided to start a vig orous campangn for an adequate ap propriation from Congress that Alaska may participate in the great PanamaI Pacific exposition to be held in San Prancisco next year A committee consisting of Judge R A Gunnison Senator H T Tripp Lafe Spray and President John Reck will draft reso lutions embodying the sentiments of the club as expressed and forwarded to the same to Alaskas delegate in congress and to other friends of Alas ka in congress as well as to other points where aid may possibly be se cured in pressing Alaskas claim in this respect All commercial bodies and communities in Alaska are re quested to Join forces with Juneau to the end that an appropriation may be secured that will permit A",
-          "lccn": "sn84020657",
-          "page": "1"
         }
       ],
       "sourceUrl": "https://www.loc.gov/collections/chronicling-america/?c=12&sp=1&st=gallery&dl=page&searchType=advanced&qs=wireless+telegraph&ops=PHRASE&start_date=1800-01-01&end_date=1930-12-31&fo=json&at=results%2Cpagination",
-      "sourceSha256": "5bd7ea6eb3d04375b9a2088ebe585c10621fe94682c4afe1ba1ffb2466837dc6",
+      "sourceSha256": "15e4dcf0da5ee5bb09e886b25e2af71f663fb3753bc1e0373cedcdb016557650",
       "sourceTransport": "CoolCode newspaper gateway",
-      "sourceCheckedAt": "2026-12-23T11:35:13.354000+00:00"
+      "sourceCheckedAt": "2026-12-23T16:47:33.961000+00:00"
     },
     {
       "id": "sea",
@@ -638,71 +638,39 @@
       "operator": "PHRASE",
       "fromYear": 1800,
       "toYear": 1930,
-      "total": 3896,
+      "total": 3801,
       "records": [
         {
-          "id": "sn88064384-1913-11-01-ed-1-0368",
-          "title": "Image 2 of The St. Mary banner (Franklin, Parish of St. Mary, La.), November 1, 1913",
-          "date": "1913-11-01",
-          "url": "https://www.loc.gov/resource/sn88064384/1913-11-01/ed-1/?sp=2&q=sea+serpent",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_kadabra_ver01:data:sn88064384:00295873875:1913110101:0368/full/pct:6.25/0/default.jpg#h=443&w=273",
-          "paper": "the st. mary banner (franklin, parish of st. mary, la.) 1889-1931",
-          "city": "franklin",
-          "state": "louisiana",
+          "id": "2018270203-1913-10-02-ed-1-0595",
+          "title": "Image 7 of The Loup City northwestern (Loup City, Neb.), October 2, 1913",
+          "date": "1913-10-02",
+          "url": "https://www.loc.gov/resource/2018270203/1913-10-02/ed-1/?sp=7&q=sea+serpent",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_ancientbison_ver01:data:2018270203:00279527446:1913100201:0595/full/pct:6.25/0/default.jpg#h=455&w=337",
+          "paper": "the loup city northwestern (loup city, neb.) 189?-1917",
+          "city": "loup city",
+          "state": "nebraska",
           "language": [
             "english"
           ],
-          "ocrExcerpt": "ERPE LD AS ANTA CLAUS I O many hoaxes dealing with the sea serpent have been played by imagina tive travelers who have described and sketched the modern saurian that the very name of the brute avoided by all but the brave To say that you have seen the sea serpent is to put with your own tongue a blot on your own character Skip pers who have beheld the monster have made no entry of the fact in their log book lest they be derided when their vessels are snug in port Naturalists have hemmed and hawed in their writings regarding it Poets have been reticent upon the theme all except John Milton whose remarks upon Leviathan in Paradise Lost have been construed by a modern au ftiority to mean Sea Serpent pure and simple For a century the scientific world has looked at sea serpents askance And yet there is one professional field in life who members have sup plied more data concerning sea ser pent",
-          "lccn": "sn88064384",
-          "page": "2"
+          "ocrExcerpt": "CHILDREN LOVE ________ it is cruel to force nauseating harsh physic into a sick child Look back at your childhood days Remember the dose mother insisted oncastor oil calomel cathartics How you hated them how you fought against taking them With our children its different Mothers who cling to the old form of physic simply dont realize what they do The childrens revolt Is wellfound ed Their tender little insides are injured by them If your childs stomach liver and bowels need cleansing give only deli cious California Syrup of Figs Its action is positive but gentle Millions of mothers keep this harmless fruit laxative handy they know children love to take it that it never fails to clean the er and bowels and sweet en the stomach and that a teaspoonful given today saves a sick child tomor row Ask at the store for a 50cent bottle of California Syrup of Figs which has full directions for babies",
+          "lccn": "2018270203",
+          "page": "7"
         },
         {
-          "id": "sn88064057-1913-09-27-ed-1-0249",
-          "title": "Image 2 of Abbeville progress (Abbeville, Vermilion Parish, La.), September 27, 1913",
-          "date": "1913-09-27",
-          "url": "https://www.loc.gov/resource/sn88064057/1913-09-27/ed-1/?sp=2&q=sea+serpent",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_karma_ver01:data:sn88064057:00280761734:1913092701:0249/full/pct:6.25/0/default.jpg#h=502&w=363",
-          "paper": "abbeville progress (abbeville, vermilion parish, la.) 1913-1944",
-          "city": "abbeville",
-          "state": "louisiana",
+          "id": "sn84020645-1925-02-27-ed-1-0884",
+          "title": "Image 10 of The Montgomery advertiser (Montgomery, Ala.), February 27, 1925",
+          "date": "1925-02-27",
+          "url": "https://www.loc.gov/resource/sn84020645/1925-02-27/ed-1/?sp=10&q=sea+serpent",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:au:batch_au_hurston_ver01:data:sn84020645:00517018053:1925022701:0884/full/pct:6.25/0/default.jpg#h=436&w=311",
+          "paper": "the montgomery advertiser (montgomery, ala.) 1885-1982",
+          "city": "montgomery",
+          "state": "alabama",
           "language": [
             "english"
           ],
-          "ocrExcerpt": "U iW2S VWONDERFUL LANU brut To ther hcrs w Ii ha v iri S11 Full Dress Costume of the Children to of Mr Roses Home Land of tiuhs oluntry nd Is at the h l cull eigh siha fanl Are s rutus have told me that tile they io d lindia more than iany iea ether ctountry hI continued I can of sot understaal it for I look upon this Xia country as thie mnost riemarkabl na dot tion on earth If I were to select a de place to live I should pick Washing Re ton ac the most delightful tityv It is nii far more beautiful cleaner and more de Interesting than any city I have vis est lted in this country and as for Eu Ne rope there Is no city that can comi pare with it Itombay and Calcutta wo the two principal cities of India are set exceedingly interesting and curious I scI have no doubt I was born in liom to bay Sly father was a Hlindu and my ga mother an American of ScotchIrish Pl parentage When I was a boy I ",
-          "lccn": "sn88064057",
-          "page": "2"
-        },
-        {
-          "id": "sn85053057-1899-03-11-ed-1-0580",
-          "title": "Image 15 of Daily inter mountain (Butte, Mont.), March 11, 1899",
-          "date": "1899-03-11",
-          "url": "https://www.loc.gov/resource/sn85053057/1899-03-11/ed-1/?sp=15&q=sea+serpent",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_jewelwing_ver01:data:sn85053057:00295860248:1899031101:0580/full/pct:6.25/0/default.jpg#h=432&w=330",
-          "paper": "daily inter mountain (butte, mont.) 1881-1901",
-          "city": "butte",
-          "state": "montana",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "THE ASTONISHING RECORD OF A PUGILIST WHO HAS KNOCKED OUT MORE THAN THREE HUNDRED MENHE HAS PROM ISED US A NEW BLOW Robert Fitzsimmons has the battle of his life before him He thought lie hatl fought it when he knocked out Corbett on St Patricks day 1S97 in Carson City But now a youngerand some say clevererman than Corbett is to face Fitz and he and his wife and the public feel that there is to be a crisis Fitzsimimons knowing Ute task that is before him will as usual be trained to the hour Although Fitz is a scientific phenomenon in the pugilistic sphere ha trains exactly opposite to the way he fights There is no rougher trainer among m i m n ROUGHING IT WITH ONE OF HIS TRAINERS fighters than Fitzsimmons He likes to rough it wrestle and strain all his mus cles and it is this work that has enabled him to receive several good cracks on the jaw without fazing him Bob has al ready started in",
-          "lccn": "sn85053057",
-          "page": "15"
-        },
-        {
-          "id": "sn85034235-1914-10-15-ed-1-0170",
-          "title": "Image 1 of The Bossier banner (Bellevue, Bossier Parish, La.), October 15, 1914",
-          "date": "1914-10-15",
-          "url": "https://www.loc.gov/resource/sn85034235/1914-10-15/ed-1/?sp=1&q=sea+serpent",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:lu:batch_lu_ninetails_ver01:data:sn85034235:00295874648:1914101501:0170/full/pct:3.125/0/default.jpg#h=259&w=184",
-          "paper": "the bossier banner (bellevue, bossier parish, la.) 1859-1952",
-          "city": "benton",
-          "state": "louisiana",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "Established July I 1859 fiftythird year THE BOSSIER BANNER A Map of Busy Life Its Fluctuations and Its Vast Concerns Subscription 1 per Year BENTON BOSSIER PARISH LA THURSDAY OCTOBER 15 1914 NUMBER 42 Order Your Drugs by Parcel Post From our store where you have the largest drug stock in Louisiana always ready to meet your de mands Mail orders have individual attention which assures you the same care and selection as you have when shopping in person Remember our schedule of prices when making up your orders Our Prices Every Day in the Year 1 articles 3 cents 50 cent articles ___38 cents 25 cent articles 19 cents SÊTSend cash with your order and it will be filled by return mail Any difference in price or postage will be returned should you send too much ThL ORICINAL CUTRATL ORURÖTORR Both Telephones 637 Corner Texas and Market Streets 9903030300330333003080003 GQ30Q03Q30C00Q0QQ00QQ00QQ0 S",
-          "lccn": "sn85034235",
-          "page": "1"
+          "ocrExcerpt": "We are going to the castle ot gol t lien towers t5 visit whoever lives there Raggedy Ann told the kind sek I serpent who had rescued them from the lake I have always wanted to go to the castle too the sea serpent said with f a sigh But you know 1 really should stay at home here in the lake There is so much for me to do heret 1 What do you have to do Mr Tuney Bsked the sea serpent You surely do not have work to do Do you V Oh indeed I do the sea serpent re piled as he wiggled his long tall f have lots and lots of work to do I Jji take care of the fish and see that the tad poles grow up to be real nice hoppy toads and everything Then j too thlnK how handy I am if a boat overturns like yours did That is very true Lady Ltndy said as she patted the sea serpent kindly fr upon the head We would never have fbeen rescued If It had not been for you X spect I spect not the sea serpent said Anyway I",
+          "lccn": "sn84020645",
+          "page": "10"
         },
         {
           "id": "sn83030193-1902-08-11-ed-1-0846",
@@ -719,6 +687,22 @@
           "ocrExcerpt": "i Itlm r1 i It 1 r lb 0 THE WORLD MONDAY EVENING AUGUST 111902 It 1 POTS WIFE p IS BLAMED S Mrs Shaw the Woman Named in Church Row in Bronx Ac cuses Mrs Hooper DENIES MARRIAGE STORY Girl Whom Clergyman Is Said to Have Alluded to Was Only 14 Years Old and an Invalid When He Joined Pilgrim 0 According to Rev John Hooper of PI grim Baptist Clurrh at Ocp Hun dred and Seventysixth street and Boston Road ho has been ousted from his pastorate by the efforts ot a woman In the congregation who was disappointed because ho was a married man when he took charge of the church seven years ago ana could not marry her adopted I daughter Ho charges too that In a recent r meeting of the church members one of them threw a Bible at him Mrs Rachel Shaw of Zyse and One Hundred and Seventysixth strec Is the on woman In the congregation who has an adopted daughter and she admits that she Is the woman re ferred ",
           "lccn": "sn83030193",
           "page": "3"
+        },
+        {
+          "id": "sn99021999-1905-03-19-ed-1-0626",
+          "title": "Image 29 of Omaha daily bee (Omaha [Neb.]), March 19, 1905, (SUPPLEMENT)",
+          "date": "1905-03-19",
+          "url": "https://www.loc.gov/resource/sn99021999/1905-03-19/ed-1/?sp=29&q=sea+serpent",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:nbu:batch_nbu_norris_ver01:data:sn99021999:00280778163:1905031901:0626/full/pct:6.25/0/default.jpg#h=464&w=350",
+          "paper": "omaha daily bee (omaha [neb.]) 187?-1922",
+          "city": "omaha",
+          "state": "nebraska",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "I R fcUDTARD KIPLINO has carried strange new to the Jungle He has probably told it to Bagheera the Black Panther an probably Bagheera has told It to Baloo the Sleepy Brown Bear and Baloo probably baa toM It to Kaa the big Rock Python And they are H asking What was It Rudyard Kipling saw In the sea on the way to the Jungle The strange news has traveled all through the Jungle and even out across the seas across the warm water of the Indian ocean Into the cooler water of the North Pacific and Into the cold water of Bering sea or the Python told It to the Kite and the Kite told It to the Sea Oull the Sea Oull to the Grampus and the Grampus to the Otter and the Otter to the little White Seal And they are all nuking what was It Rudyard Kipling saw In the sea on his way to the jungle It all happened this way Rudyard Kipling was on board the steamer Armadale Custle on his way from England to Cap",
+          "lccn": "sn99021999",
+          "page": "29"
         },
         {
           "id": "sn85044812-1896-04-19-ed-1-0942",
@@ -753,6 +737,38 @@
           "page": "3"
         },
         {
+          "id": "sn89066620-1905-10-12-ed-1-0267",
+          "title": "Image 2 of The Jackson herald (Jackson, Mo.), October 12, 1905",
+          "date": "1905-10-12",
+          "url": "https://www.loc.gov/resource/sn89066620/1905-10-12/ed-1/?sp=2&q=sea+serpent",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:mohi:batch_mohi_felice_ver01:data:sn89066620:00200292273:1905101201:0267/full/pct:6.25/0/default.jpg#h=382&w=273",
+          "paper": "the jackson herald (jackson, mo.) 1897-1911",
+          "city": "jackson",
+          "state": "missouri",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "LESSON THREE The lerd huth done iOlDEN TKXT lsil tL63 Bind t The rrophecles of tlio Return Rven before tho beginning of the ex lip when It was only threatened there was Joined with the warning a promise of restoration See Isa H and 11 Assyria the oppressor should he destroyed like n eedar though it towered like the huge cedars of Ieb anon dsn 10 1210 24 33 34 eomp Kzek 31 3 11 The point of this prophecy lies In the fact that the ce dar although the grandest of the daughters of the forest yet when once cut down never snrlngs tip ncaln Isaiah again and again prophesies Hie rinA irhantors 4ii and even names Cyrus as the ore through whom it should come Through Ezo llcl come promises of the new heart which would render the return moral ly possible Kzek 11 and 3t He pictures the valley of dry bones eyni bolizing the condition of Israel in cap tivity again coming to life In the re turn Kzek 37 ",
+          "lccn": "sn89066620",
+          "page": "2"
+        },
+        {
+          "id": "sn86090238-1909-07-28-ed-1-0367",
+          "title": "Image 4 of San Antonio light and gazette (San Antonio, Tex.), July 28, 1909",
+          "date": "1909-07-28",
+          "url": "https://www.loc.gov/resource/sn86090238/1909-07-28/ed-1/?sp=4&q=sea+serpent",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_justin_ver01:data:sn86090238:00517175663:1909072801:0367/full/pct:6.25/0/default.jpg#h=409&w=317",
+          "paper": "san antonio light and gazette (san antonio, tex.) 1909-1911",
+          "city": "san antonio",
+          "state": "texas",
+          "language": [
+            "english"
+          ],
+          "ocrExcerpt": "4 SAN ANTONIO LIGHT mo warn Founded January 10 IMI Member Aaeoelated Presa Evening Dally Sunday Morning O D ROBBINS Publisher A G MUNRO Business Manager K 8 ORSILLT Managing Editor TILEPHONE CALLS Busfneaa Office and Circulation De oartmeet both phones IT Editorial Denartment both phones 135 OF SUBSCRIPTION By Carrier or Mall Dany and Sunday one year tn ad rance M 00 Dally and Sunday one month 60c Sunday Edition one year JOO Slagle Copies Dally or Sunday 6c Entered at the Postoffice at San Antonio Texas as Fscondclass Matter The 8 C Beckwith Special Agency Representative New York Tribune Building Chicago Tribune Building TO SUBSCRIBERS It is Important when desiring the ad dress of your paper changed to give both old and new addresses Should delivery be Irregular please notify the office Either telephone 176 PUBLISHERS NOTICE Subscribers to the Light and Gazette are requested to pay money",
+          "lccn": "sn86090238",
+          "page": "4"
+        },
+        {
           "id": "sn88084272-1913-08-02-ed-1-0223",
           "title": "Image 19 of El Paso herald (El Paso, Tex.), August 2, 1913, (Week-End Edition, COMIC SECTION)",
           "date": "1913-08-02",
@@ -785,20 +801,20 @@
           "page": "6"
         },
         {
-          "id": "sn83016025-1894-01-31-ed-1-0010",
-          "title": "Image 4 of The Portland daily press (Portland, Me.), January 31, 1894",
-          "date": "1894-01-31",
-          "url": "https://www.loc.gov/resource/sn83016025/1894-01-31/ed-1/?sp=4&q=sea+serpent",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_halfwayrock_ver01:data:sn83016025:00414210843:1894013101:0010/full/pct:6.25/0/default.jpg#h=409&w=317",
-          "paper": "the portland daily press (portland, me.) 1862-1921",
-          "city": "portland",
-          "state": "maine",
+          "id": "sn86090330-1908-09-20-ed-1-0891",
+          "title": "Image 36 of The San Antonio light (San Antonio, Tex.), September 20, 1908",
+          "date": "1908-09-20",
+          "url": "https://www.loc.gov/resource/sn86090330/1908-09-20/ed-1/?sp=36&q=sea+serpent",
+          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:txdn:batch_txdn_icaria_ver01:data:sn86090330:00517175213:1908092001:0891/full/pct:6.25/0/default.jpg#h=415&w=318",
+          "paper": "the san antonio light (san antonio, tex.) 1907-1909",
+          "city": "san antonio",
+          "state": "texas",
           "language": [
             "english"
           ],
-          "ocrExcerpt": "PORTLAND DAILY PRESS AND MAINE STATE PRESS Subscription Rates Daily In advance 6 per year S3 for si months 150 a quarter 50 cents a mouth The Daily is delivered every morning bj carrier anywhere within the city limits aud a VVoodfords without extra charge Daily Notin advance invariably at the rate of 7 a year Maine State Press Weekly published every Thursday 2 per year 1 for six months 50 cents a quarter 25 cents for trial subscrip tion of six weeks Persons wishing to leave town for long or short periods may Have the address of then paper changed as often as desired Advertising Rates In Daily Press 150 per square first week 75 cents per week after Three tnsei tions or less 100 per square Every other day advertisements one third less than these Half square advertisements 100 pet w eek Prst week half price each succeeding week A Square is a space of the width of a col umn and one inch long",
-          "lccn": "sn83016025",
-          "page": "4"
+          "ocrExcerpt": "Best Wit and Humor by Famous Artists for Young and Old Copyright 190fi by AmericanJourna Bramlner wt ll be too late and spoil it all NEVER AGAIN By T E POWERS Copyright 1908 by AmerlcanJourni RHYMO THE MONK OH PIFFLE Todavs Best Story yNCLB JOE CANNON last Fall enter talued a constituent from the State Hint la famous for its corn aa well as Caines 1 The guest found deep eatlstactlon In every dhih that was act upon the hotel table blit the statesman was entirely en grossed In a huge platter of boiled sweet corn to which ths rest of hie dinner served only as a sort of relish Bar after ear of corn was turned adroitly beneath the Speakers teeth and the eonutryman gradually forgot hl own appetite in gat ing at this proceas Joe he 1 blurted out dually I wish you would teU ae in confidence what it costa you to bkjn here Ob a mat tie of 6 a day his host replied picking up a fresh ear of corn In ",
+          "lccn": "sn86090330",
+          "page": "36"
         },
         {
           "id": "sn85038485-1909-01-03-ed-1-0038",
@@ -815,28 +831,12 @@
           "ocrExcerpt": "Forbes Piano Co Secure Firs Award Thousands ol Satisfied Customers THE REWARD IDOL With 1908 only history and 1909 before us we again ask your trade with the same assurance of giving you more for your money than any piano firm in the United States Souths Largest Firm Aside from our large store in Birming ham we have located In Memphis and Jackson Tenn Mobile Anniston Bid Montgomery Ala Rome Ga and Jack son Miss stores that are the first of their kind in these growing cities We all know the advantage of being near the people with whom you trade The buy ers advantage is manifold and their ap preciation of this fact Is shown in the large increase of our trade Our large trade makes ud large buyers and the biggest buyers secure the closest prices You get the idea Manufactures Our president IS E Forbes is a large stockholder and vice president of one of the larger piano Industries of our coun ",
           "lccn": "sn85038485",
           "page": "15"
-        },
-        {
-          "id": "2016270503-1899-05-27-ed-1-0436",
-          "title": "Image 10 of Waterbury evening Democrat (Waterbury, Conn.), May 27, 1899",
-          "date": "1899-05-27",
-          "url": "https://www.loc.gov/resource/2016270503/1899-05-27/ed-1/?sp=10&q=sea+serpent",
-          "image": "https://tile.loc.gov/image-services/iiif/service:ndnp:ct:batch_ct_hickory_ver01:data:2016270503:00271762835:1899052701:0436/full/pct:6.25/0/default.jpg#h=410&w=343",
-          "paper": "waterbury evening democrat (waterbury, conn.) 1897-1900",
-          "city": "waterbury",
-          "state": "connecticut",
-          "language": [
-            "english"
-          ],
-          "ocrExcerpt": "WATERBURY EVENING DEMOCRAT SATURDAY MAY 27 1899 r TO PREACH THE GOSPEL OF WEALTH That Is the Mission Which Gladstone Predicted Carnegies Old Age t For the first time since the days of fV Aristotle the world is to behold the spectjvle of a man of fortune giving h twjity the millions which it has taken him fflty years to accumulate v At the age of 12 just half a century fx ago little ADdy Carnegie went to work K THE3EATV SO COCK MANTLE PfKE IN EXQUISITE PIECE OF CARVING MAN HOPES TO EARN la a telegraph office in Pittsburg Pa where he ran errands lea years later he had saved enough money to be able to put a little in a Tentnre which7 Woodruff the sleeping cur man was attempting Carnegie put his time his small money and his whole brains in the scheme and it was a finan cial success Soon after he was ap pointed superintendent of the Pittsburg Division of the Pennsylvania Railroad Meanwhile a ",
-          "lccn": "2016270503",
-          "page": "10"
         }
       ],
       "sourceUrl": "https://www.loc.gov/collections/chronicling-america/?c=12&sp=1&st=gallery&dl=page&searchType=advanced&qs=sea+serpent&ops=PHRASE&start_date=1800-01-01&end_date=1930-12-31&fo=json&at=results%2Cpagination",
-      "sourceSha256": "747c6897bd782af2207a21213c36fbe9a56cbedb5c4f7e66fa1b93806adb203c",
-      "sourceTransport": "CoolCode newspaper gateway",
-      "sourceCheckedAt": "2026-12-23T11:35:55.930000+00:00"
+      "sourceSha256": "5f7d3215fe21dabec3ab6c0dc86334b1e2ed62544c63ecadaf04c1984d94e956",
+      "sourceTransport": "Library of Congress",
+      "sourceCheckedAt": "2026-12-23T16:49:02.005773+00:00"
     },
     {
       "id": "halifax",
@@ -846,7 +846,7 @@
       "operator": "PHRASE",
       "fromYear": 1800,
       "toYear": 1930,
-      "total": 375048,
+      "total": 429663,
       "records": [
         {
           "id": "sn83030431-1917-12-07-ed-1-0452",
@@ -1042,14 +1042,14 @@
         }
       ],
       "sourceUrl": "https://www.loc.gov/collections/chronicling-america/?c=12&sp=1&st=gallery&dl=page&searchType=advanced&qs=halifax&ops=PHRASE&start_date=1800-01-01&end_date=1930-12-31&fo=json&at=results%2Cpagination",
-      "sourceSha256": "728f7e7ee4c4bc86cbad710b7e676307fc3c2c1323356aa6e12e3e7064383786",
-      "sourceTransport": "Library of Congress",
-      "sourceCheckedAt": "2026-12-23T11:37:19.364287+00:00"
+      "sourceSha256": "542cbf3d3b4e220ddbc9c8b9ee3c324791c045cff0ed83c7952412d3d84e4435",
+      "sourceTransport": "CoolCode newspaper gateway",
+      "sourceCheckedAt": "2026-12-23T16:49:44.795000+00:00"
     }
   ],
   "collectionRun": {
     "repository": "jsdyer/oldnews-oddities",
-    "id": "51321869274",
+    "id": "51385372276",
     "attempt": "1"
   }
 }
