@@ -22,22 +22,24 @@ function retryAdvice(header) {
   return Number.isFinite(time) ? `Try again after ${new Date(time).toUTCString()}.` : 'Please try again later.';
 }
 
-// Keep the official URL in citations. Each attempt uses the normal monitored
-// endpoint and shares the original search deadline, including the pause.
-export async function searchNewspapers(sourceUrl, signal, {
+// A Library gateway failure can itself take 50 seconds. Leave a bounded
+// extra 30 seconds for one retry, without extending the first attempt or
+// ignoring an explicit cancellation. The pause uses the same overall clock.
+export async function searchNewspapers(sourceUrl, signal = new AbortController().signal, {
   onStatus = () => {}, onStart = () => {}, minimumIntervalMs = 4000, timeoutMs = 90000
 } = {}) {
   const target = new URL(gateway);
   target.search = new URL(sourceUrl).search;
   const deadline = Date.now() + timeoutMs;
+  const overall = AbortSignal.any([signal, AbortSignal.timeout(timeoutMs + 30000)]);
   const seconds = Math.max(8, Math.ceil(minimumIntervalMs / 1000));
   for (let attempt = 1; attempt <= 2; attempt++) {
-    signal.throwIfAborted();
+    overall.throwIfAborted();
     onStart();
     const response = await fetch(target, {
       credentials: 'omit',
       referrerPolicy: 'no-referrer',
-      signal,
+      signal: AbortSignal.any([overall, AbortSignal.timeout(timeoutMs)]),
       headers: {Accept: 'application/json'}
     });
     const isJSON = (response.headers.get('content-type') || '').includes('application/json');
@@ -51,12 +53,13 @@ export async function searchNewspapers(sourceUrl, signal, {
         && message.startsWith(`The Library of Congress returned HTTP ${status} for this search.`);
       if (temporary && attempt === 1 && retryAfter === null && deadline - Date.now() > seconds * 1000 + 10000) {
         onStatus(`The Library returned HTTP ${status}. Trying the same search once more in ${seconds} seconds. You can still read the pages below.`);
-        await pause(seconds * 1000, signal);
-        onStatus('Trying the Library search again…');
+        await pause(seconds * 1000, overall);
+        onStatus('Trying the Library search again. The retry can add up to 30 seconds to the original time limit.');
         continue;
       }
       if (temporary) throw new Error(message + ' ' + retryAdvice(retryAfter));
       if (status === 429) throw new Error('Newspaper searches are temporarily limited. ' + (retryAfter ? retryAdvice(retryAfter) : message || 'Please try again later.'));
+      if (issue?.code === 'source_redirect') throw new Error('The Library redirected this search. Open the original Library link to continue, or use the saved pages below.');
       if (issue?.code === 'source_unavailable') throw new Error('The Library of Congress could not complete this live search.');
       throw new Error(message || `Newspaper search returned HTTP ${status}. Try again later.`);
     }

@@ -20,7 +20,8 @@ test('a brief archive failure retries exactly the same page once, with pacing an
   });
   assert.deepEqual(result, {...reply, retried:true});
   assert.equal(calls.length, 2);
-  assert.deepEqual(calls[0], calls[1]);
+  assert.equal(calls[0][0], calls[1][0]);
+  assert.notEqual(calls[0][1].signal, calls[1][1].signal);
   assert.match(calls[0][0], /qs=halifax&sp=2$/);
   assert.equal(events.filter(x => x === 'start').length, 2);
   assert.match(events[1], /HTTP 503.*9 seconds/);
@@ -36,6 +37,7 @@ test('persistent failure stops at two, retaining the reference and advice', asyn
 test('no retries on verification, limits, explicit delay, unknown errors, invalid results or insufficient time', async t => {
   const blocked = Response.json({error:{code:'loc_http_503',message:'The Library requested browser verification.'}}, {status:503});
   const cases = [
+    [Response.json({error:{code:'source_redirect'}},{status:502}), /redirected this search/],
     [blocked, /verification/], [failure(403), /403/], [failure(429, {'Retry-After':'60'}), /60 seconds/],
     [failure(503, {'Retry-After':'120'}), /120 seconds/], [failure(504), /504/, 15000],
     [Response.json({error:{code:'source_unavailable'}},{status:503}), /could not complete/],
@@ -56,4 +58,30 @@ test('the original deadline can abort the wait without sending another request',
     onStatus:() => queueMicrotask(() => controller.abort())
   }), {name:'AbortError'});
   assert.equal(calls.mock.callCount(), 1);
+});
+
+test('two slow Library responses fit the bounded retry, with the first attempt still capped', async t => {
+  let elapsed=0, calls=0;
+  const timers=[];
+  t.mock.method(Date,'now',()=>elapsed);
+  t.mock.method(AbortSignal,'timeout',ms=>{
+    const timer=new AbortController();
+    timers.push({end:elapsed+ms,timer});
+    return timer.signal;
+  });
+  function advance(ms){
+    elapsed+=ms;
+    for (const {end,timer} of timers) if(end<=elapsed)timer.abort();
+  }
+  t.mock.method(globalThis,'setTimeout',(fn,ms)=>{advance(ms);queueMicrotask(fn);});
+  t.mock.method(globalThis,'fetch',async(_,options)=>{
+    calls++;
+    advance(50000);
+    options.signal.throwIfAborted();
+    return calls===1?failure(503):Response.json(reply);
+  });
+  const result=await searchNewspapers(url);
+  assert.equal(result.retried,true);
+  assert.equal(elapsed,108000);
+  assert.deepEqual(timers.map(t=>t.end),[120000,90000,148000]);
 });

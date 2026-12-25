@@ -100,8 +100,12 @@ can be slow or blocked during heavy load. The Library explicitly warns that even
 requests below its limit may receive HTTP 429 or HTML verification pages. CoolCode shares request pacing across both newspaper tools. Earlier results and clippings remain available when a request fails.
 
 If the Library returns a temporary HTTP 502, 503 or 504, the browser can repeat
-the same search once after eight seconds. Both attempts share the original
-time limit. The browser skips the retry when time is short, the service sends
+the same search once after eight seconds. Each attempt has its configured
+time limit. A retry can extend the full search by at most 30 seconds, including
+the wait. With the default settings the first attempt has up to 90 seconds
+and the whole search has up to 120 seconds. Redirects stop the request
+without forwarding private access details. The browser skips the retry when
+the original time is almost up, the service sends
 a Retry-After header, or the Library requests verification. Rate limits also
 stop the search. Each attempt goes through the shared service, so recovery
 leaves the first failure eligible for logging. Results can come from its cache.
